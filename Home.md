@@ -1,15 +1,8 @@
 # Welcome to the PinMe wiki!
 
 <p><a href="#intro"> Introduction</a><br>
-&nbsp;&nbsp; <a href="#1.1 Purpose">1.1 Purpose</a><br>
-&nbsp;&nbsp; <a href="#1.2 Scope">1.2 Scope</a><br>
-&nbsp;&nbsp; <a href="#1.3 Definitions, Acronyms, and Abbreviations">1.3 Definitions, Acronyms, and Abbreviations</a><br>
-&nbsp;&nbsp; <a href="#1.4 References">1.4 References</a><br>
 <a href="#description"> Description</a><br>
 <a href="#requirements"> Requirements</a><br>
-&nbsp;&nbsp; <a href="#ui-req">3.1 UI Requirements</a><br>
-&nbsp;&nbsp; <a href="#functional-req">3.2 Functional Requirements</a><br>
-&nbsp;&nbsp; <a href="#nonfunctional-req">3.3 Non-Functional Requirements</a><br>
 <a href="#prioritization"> Prioritization</a><br>
 <a href="#diagrams"> Diagrams</a></p>
 
