@@ -27,11 +27,12 @@ PinMe is a map-based social media app that allows users to see local events in r
 
 ### 1.4 References
 
-### 3.1.1 User Interface
+
 
 ## Description
 
 ## Requirements
+### 3.1.1 User Interface
 
 ## Prioritization 
 
