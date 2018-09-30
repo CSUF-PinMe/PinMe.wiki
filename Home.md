@@ -1,13 +1,13 @@
 # Welcome to the PinMe wiki!
 
-<p><a href="#intro">1. Introduction</a><br>
-<a href="#description">2. Description</a><br>
-<a href="#requirements">3. Requirements</a><br>
+<p><a href="#intro"> Introduction</a><br>
+<a href="#description"> Description</a><br>
+<a href="#requirements"> Requirements</a><br>
 &nbsp;&nbsp; <a href="#ui-req">3.1 UI Requirements</a><br>
 &nbsp;&nbsp; <a href="#functional-req">3.2 Functional Requirements</a><br>
 &nbsp;&nbsp; <a href="#nonfunctional-req">3.3 Non-Functional Requirements</a><br>
-<a href="#prioritization">4. Prioritization</a><br>
-<a href="#diagrams">5. Diagrams</a></p>
+<a href="#prioritization"> Prioritization</a><br>
+<a href="#diagrams"> Diagrams</a></p>
 
 ## Introduction
 
