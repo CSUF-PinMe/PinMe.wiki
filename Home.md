@@ -1,6 +1,7 @@
 # Welcome to the PinMe wiki!
 
 <p><a href="#intro"> Introduction</a><br>
+&nbsp;&nbsp; <a href="#1.1 Purpose">1.1 Purpose</a><br>
 <a href="#description"> Description</a><br>
 <a href="#requirements"> Requirements</a><br>
 &nbsp;&nbsp; <a href="#ui-req">3.1 UI Requirements</a><br>
