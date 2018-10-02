@@ -85,6 +85,8 @@ The Menu will allow users to alter information in their profile, view and manage
 
 ![Select an item from the menu](https://imgur.com/q0KIfu5.png)
 
-Figure 10: The following diagram shows the user case diagram created for the PinMe app. This diagram illustrates the different ways that external entities will interact with the app.
+Figure 10: 
+
+The following diagram shows the user case diagram created for the PinMe app. This diagram illustrates the different ways that external entities will interact with the app.
 
 ![UML](https://imgur.com/Fb3S53M.png)
