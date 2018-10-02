@@ -85,4 +85,6 @@ The Menu will allow users to alter information in their profile, view and manage
 
 ![Select an item from the menu](https://imgur.com/q0KIfu5.png)
 
-![](https://pdf-service-lucidchart-com.s3.amazonaws.com/308b2a49-ce70-4316-b988-e3259b17dc5e?X-Amz-Security-Token=FQoGZXIvYXdzEMf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDP7WTonhX9ReaZpWqCK3A62PJ6n5s0%2Fi7yLQpwhDaLtamO7ywBOocyoyfPDHFy1TlFdpzLCwM9MiOXWr11z5VXiRujPRmlshj7hPlSGRa5NkgJ2PVHjZCsJqJqbHDUvwe2QJmsPEYBI%2BhNsCadcYLx9oaeyFB8pS0ErKuIExcLKR%2BjZQt%2BvaWMPgO6z4vlxebn6KiiAnWs1qaFXzHqewnQdheoBu8SmaNytzYpOY4%2FDlsuewa2rbHbgMRKCMWLHK5t5sIhinczQEpNskpPTsG8bsSbL9BjwKatmOHizu8n48uKYtLS6BdblEMWOi77eI4LlRQMkNmbGrud%2FuIxwiJcB71bSF5CuBSuY1Fpb1uqaijrpBsx5gmkXO1j%2B98iMO%2Br9IihLvVaepgL2rextoyQAbP%2BAUcMWVAn6%2Fs1MREywzXN3h9Rtt5uUaERl9QuLnKTNHeVeikZ%2FwkOZteMJUg4tJ9X7HbevN2zf95OcEaJp4kPhF5eTlOs67a2WfLJFq9ot%2BfC%2BJo6WreFEPhvLRnvHF7nT3ugvtyTM45AqIkWJ5wQHLwfK2FDqcRF2Du9NpgHOA8OFLbB9kwuUa7AtTU4eBhyNarGQov%2F%2FE3QU%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20180930T221410Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Credential=ASIA5TVUEXNTPQFKUSXU%2F20180930%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=8abcb5a4712a04b968f528f7ad72fbd6db8c1652c03c617095392609b3659401)
+Figure 10: The following diagram shows the user case diagram created for the PinMe app. This diagram illustrates the different ways that external entities will interact with the app.
+
+![UML](https://imgur.com/Fb3S53M.png)
