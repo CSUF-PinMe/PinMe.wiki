@@ -27,10 +27,6 @@ PinMe is a map-based social media app that allows users to see local events in r
 ## Requirements
 ### 3.1.1 User Interface
 
-## Prioritization 
-
-## Diagrams
-
 Figure 1: PinMe Sign Up page
 
 When a user first opens the PinMe app, they will be required to create an account within the app. The user will be required to provide a user name, password, and email address. Features to be added include the ability to recover a lost or forgotten password by sending an email to the user.
@@ -85,7 +81,9 @@ The Menu will allow users to alter information in their profile, view and manage
 
 ![Select an item from the menu](https://imgur.com/q0KIfu5.png)
 
-Figure 10: 
+## Prioritization 
+
+## Diagrams
 
 The following diagram shows the user case diagram created for the PinMe app. This diagram illustrates the different ways that external entities will interact with the app.
 
