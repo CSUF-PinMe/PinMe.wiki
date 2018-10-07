@@ -23,27 +23,30 @@ PinMe is a map-based social media app that allows users to see local events in r
 <table>
 <thead>
 <tr>
-<th>Username</th>
-<th>Pass</th>
-<th>Email</th>
-<th>Status</th>
+<th>Term</th>
+<th>Definition</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Testuser1</td>
-<td>testpass</td>
-<td>example<i></i>@email.com</td>
-<td>Online</td>
+<td>User</td>
+<td>Someone who will be interacting with the app</td>
 </tr>
 <tr>
-<td>Usertest2</td>
-<td>pass123</td>
-<td>another<i></i>@example.com</td>
-<td>Offline</td>
+<td>DESC</td>
+<td>Description</td>
+</tr>
+<tr>
+<td>RAT</td>
+<td>Rational</td>
+</tr>
+<tr>
+<td>DEP</td>
+<td>Dependency</td>
 </tr>
 </tbody>
 </table>
+
 ### 1.4 References
 
 
