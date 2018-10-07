@@ -1,5 +1,5 @@
 # PinMe Usage
-The following page shows pictures of the PinMe application, what each screen does, and what its function is.
+The following page shows pictures of the various screens within the PinMe application, what each screen does, and what the screen's function is.
 
 <p><a href="#1-pinme-sign-up-page"> 1. PinMe Sign Up page</a><br>
 <a href="#2-pinme-login-page"> 2. PinMe Login page</a><br>
