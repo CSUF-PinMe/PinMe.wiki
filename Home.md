@@ -52,8 +52,19 @@ PinMe is a map-based social media app that allows users to see local events in r
 
 
 ## 2. Description
+There are four main components to the PinMe application: the client, the system, the APIs,and the database, and these items roughly interact as shown in the figure below.
+![Project Components](https://imgur.com/mA6gGPX.png)
+### 2.1 The Client
+The client is the user interactive experience a person will see when using the PinMe app. This is the application that the user will download and use to interact with the other components, which may include other users. The client will initiate interaction with the system, and this interaction will be done through a simple, user-friendly GUI. The GUI is an essential component of the client, therefore the rest of the app will need to be built around it. The user experience is holding a higher priority at the moment than user performance; once the functionality of the GUI is solidified, performance will become the next priority. The GUI framework will be developed using React Native and one of its many kits for building animated GUIs.
 
-![Project Components](https://imgur.com/IymXN1H.png)
+### 2.2 The System
+The system is the intermediary component that will control the interactions of the application with the user, the database, and the APIs that will be used. It will process the requests from the application to store user-inputted data into the Amazon RDS (used as a database), as well as any necessary interactions the application will need with the Google Maps API (used for map interactions) and the Amazon Cognito API (used for login system for user accounts). The system will always be running to process any information requests.
+
+The system will keep track of the users currently logged in, the pins that are currently placed within the chosen radius on the map, and where the user’s location currently is. It will also contain the necessary programming to implement changes in settings that the user will specify as well.
+
+### 2.3 The Database
+The database will store all the information needed for the accounts, the information inputted on the pins, the location of the pins (latitude and longitude), and various other settings to be implemented. There will be two types of databases: one for account information, and one for pin information. 
+
 
 ## 3. Requirements
 
