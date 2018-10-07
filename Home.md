@@ -62,7 +62,9 @@ The system is the intermediary component that will control the interactions of t
 
 The system will keep track of the users currently logged in, the pins that are currently placed within the chosen radius on the map, and where the user’s location currently is. It will also contain the necessary programming to implement changes in settings that the user will specify as well.
 
-### 2.3 The Database
+### 2.3 The API
+
+### 2.4 The Database
 The database will store all the information needed for the accounts, the information inputted on the pins, the location of the pins (latitude and longitude), and various other settings to be implemented. There will be two types of databases: one for account information, and one for pin information. 
 
 
