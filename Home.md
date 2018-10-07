@@ -33,31 +33,31 @@ PinMe is a map-based social media app that allows users to see local events in r
 ### 3.2 Functional Requirements
 This section includes the requirements that specify all the fundamental actions of the software system
 #### _3.2.1.1 Functional Requirement 1.1_
-**ID: FR1 ** 
+**ID: FR1**  
 TITLE: User Registration  
 DESC: A user should be able to register through the mobile application. The user must provide a user-name, email, and  password  
 RAT: In order for a user to register  
 DEP: none  
 #### _3.2.1.2 Functional Requirement 1.2_
-**ID: FR2  **
+**ID: FR2**  
 TITLE: User log-in  
 DESC: Given that a user has registered, then the user should be able to log into the application. The log-in information   will be stored via Amazon Web Services and in the future the users should logged in automatically.  
 RAT: In order for a user to log in  
 DEP: FR1  
 #### _3.2.1.3 Functional Requirement 1.3_
-**ID: FR3  **
+**ID: FR3**  
 TITLE: Turn location services on  
 DESC: Given that a user has logged in, then the user should have the option to turn location services on or off.  
 RAT: In order for a user to turn location services on or off  
 DEP: FR2  
 #### _3.2.1.4 Functional Requirement 1.4_
-**ID: FR4 ** 
+**ID: FR4**  
 TITLE: View interactive map  
 DESC: Given that a user has logged in, then the first page that is shown is an interactive map. From this page users  should be able to add a pin, view a pin, select the menu, and search for events. Any nearby events should be shown on the   map for the user to select and view.  
 RAT: In order for the user to view the interactive map  
 DEP: FR2  
 #### _3.2.1.5 Functional Requirement 1.5_
-**ID: FR5  **
+**ID: FR5**  
 TITLE: Adding a pin  
 DESC: Given that a user has reached the interactive map, the user should be able to pick a location and add a pin to the  interactive map. The information that can be added includes:  
 * The user’s username  
@@ -69,7 +69,7 @@ DESC: Given that a user has reached the interactive map, the user should be able
 RAT: In order for a user to add a pin.  
 DEP: FR4  
 #### _3.2.1.6 Functional Requirement 1.6__
-**ID: FR6  **
+**ID: FR6**  
 TITLE: Viewing a pin  
 DESC: Given that a user has reached the interactive map, the user should be able to select a nearby pin and view  information about the pint. This information should include:  
 * The username of the creator of the pin  
@@ -80,7 +80,7 @@ DESC: Given that a user has reached the interactive map, the user should be able
 RAT: In order for a user to view information about a pin.  
 DEP: FR4
 #### _3.2.1.7 Functional Requirement 1.7_
-**ID: FR7  **
+**ID: FR7**  
 TITLE: Menu  
 DESC: Given that a user has reached the interactive map, the user should be able to go to the menu. The menu should   include:
 * A Profile option where the user can look or update their profile information including their name, contact info, change     password or change email  
@@ -90,7 +90,7 @@ DESC: Given that a user has reached the interactive map, the user should be able
 RAT: In order for a user to access the main menu  
 DEP: FR4  
 #### _3.2.1.8 Functional Requirement 1.8_
-**ID: FR8  **
+**ID: FR8**  
 TITLE: Search  
 DESC: Given that a user has reached the interactive map, the user should be able to select a nearby pin and view  information about the pint. This information should include: 
 * The username of the creator of the pin  
@@ -101,13 +101,13 @@ DESC: Given that a user has reached the interactive map, the user should be able
 RAT: In order for a user to view information about a pin.  
 DEP: FR4  
 #### _3.2.1.9 Functional Requirement 1.9_
-**ID: FR9  **
+**ID: FR9**  
 TITLE: Picking a Location  
 DESC: Given that a user has hit the add pin button, then the user should be able to enter a location either manually or   through location services. For manual entry, the user will enter a the specific address of the pin which will include:  state, city, address, and zip code.  
 RAT: In order for a user to pick a location to place a pin.  
 DEP: FR5  
 #### _3.2.1.10 Functional Requirement 1.10_
-**ID: FR10  **
+**ID: FR10**  
 TITLE: Entering pin information  
 DESC: Given that a user has hit the add pin button and chosen a location, then the user should be able to enter   information about the pin that will be dropped.  
 RAT: In order for a user to enter information about a pin.  
@@ -119,7 +119,7 @@ DESC: Given that a user has selected a pin to view from the interactive map, the
 RAT: In order for a user to pick a location to place a pin.  
 DEP: FR7    
 #### _3.2.1.12 Functional Requirement 1.12_
-**ID: FR12  **
+**ID: FR12**  
 TITLE: Viewing favorited pins  
 DESC: Given that the user has selected the menu button, then the user should be able to view their favorited pins.  
 RAT: In order for a user to view their favorited pins.  
