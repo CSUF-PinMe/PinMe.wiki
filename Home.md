@@ -137,7 +137,7 @@ DESC: Given that the user has selected the search button, then user should be ab
 RAT: In order for the user to search manually  
 DEP: FR8  
 #### _3.2.1.15 Functional Requirement 1.15_
-**ID: FR15  **
+**ID: FR15**  
 TITLE: Filtered Search  
 DESC: Given that the user has selected the search button, then user should be able to press a filter option that will  display results based on the chosen filters applied  
 RAT: In order for the user to pick a filter to narrow search results  
