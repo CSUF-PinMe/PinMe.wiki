@@ -117,6 +117,30 @@ DESC: Given that a user has selected a pin to view from the interactive map, the
 RAT: In order for a user to pick a location to place a pin.  
 DEP: FR7    
 
+ID: FR12  
+TITLE: Viewing favorited pins  
+DESC: Given that the user has selected the menu button, then the user should be able to view their favorited pins.  
+RAT: In order for a user to view their favorited pins.  
+DEP: FR7  
+
+ID: FR13  
+TITLE: Viewing/changing settings  
+DESC: Given that the user has selected the menu button, then the user should be able to view access and change settings.   The starting app will only have the ability to change the map radius.  
+RAT: In order for a user to view their favorited pins.  
+DEP: FR7  
+
+ID: FR14  
+TITLE: Manual Search  
+DESC: Given that the user has selected the search button, then user should be able to manually enter text and search for   any events that contain related text fields. Results will then be displayed based on any connections made  
+RAT: In order for the user to search manually  
+DEP: FR8  
+
+ID: FR15  
+TITLE: Filtered Search  
+DESC: Given that the user has selected the search button, then user should be able to press a filter option that will  display results based on the chosen filters applied  
+RAT: In order for the user to pick a filter to narrow search results  
+DEP: FR8  
+
 ### 3.3 Non-functional Requirements
 
 ## 4. Prioritization 
