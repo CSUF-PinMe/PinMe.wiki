@@ -31,6 +31,7 @@ PinMe is a map-based social media app that allows users to see local events in r
 
 ### 3.1 UI Requirements
 ### 3.2 Functional Requirements
+This section includes the requirements that specify all the fundamental actions of the software system
 #### _3.2.1.1 Functional Requirement 1.1_
 ID: FR1  
 TITLE: User Registration  
