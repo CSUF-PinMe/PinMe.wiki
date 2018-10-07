@@ -58,40 +58,44 @@ DEP: FR2
 ID: FR5  
 TITLE: Adding a pin  
 DESC: Given that a user has reached the interactive map, the user should be able to pick a location and add a pin to the  interactive map. The information that can be added includes:  
-The user’s username  
-What type of pin the user wants to place  
-The start and end time of the pin. The start and end times should include a date as well as time for each to avoid any  conflicts  
-The user can choose to add a picture of the pin  
-The user can choose to add a description of the pin  
+* The user’s username  
+* What type of pin the user wants to place  
+* The start and end time of the pin. The start and end times should include a date as well as time for each to avoid any  conflicts  
+* The user can choose to add a picture of the pin  
+* The user can choose to add a description of the pin  
+
 RAT: In order for a user to add a pin.  
 DEP: FR4  
 
 ID: FR6  
 TITLE: Viewing a pin  
 DESC: Given that a user has reached the interactive map, the user should be able to select a nearby pin and view  information about the pint. This information should include:  
-The username of the creator of the pin  
-The type of pin  
-The time frame when the pin starts and when the pin ends  
-If there is a picture or description of the pin, then the user should be able to view them 
+* The username of the creator of the pin  
+* The type of pin  
+* The time frame when the pin starts and when the pin ends  
+* If there is a picture or description of the pin, then the user should be able to view them 
+
 RAT: In order for a user to view information about a pin.  
 DEP: FR4
 
 ID: FR7  
 TITLE: Menu  
-DESC: Given that a user has reached the interactive map, the user should be able to go to the menu. The menu should   include:  
-A Profile option where the user can look or update their profile information including their name, contact info, change   password or change email  
-The user will have a favorites section where they can view their favorited pins  
-The user will be able to change the settings in the app: area radius  
+DESC: Given that a user has reached the interactive map, the user should be able to go to the menu. The menu should   include:
+* A Profile option where the user can look or update their profile information including their name, contact info, change     password or change email  
+* The user will have a favorites section where they can view their favorited pins  
+* The user will be able to change the settings in the app: area radius  
+ 
 RAT: In order for a user to access the main menu  
 DEP: FR4  
 
 ID: FR8  
 TITLE: Search  
 DESC: Given that a user has reached the interactive map, the user should be able to select a nearby pin and view  information about the pint. This information should include: 
-The username of the creator of the pin  
-The type of pin  
-The time frame when the pin starts and when the pin ends  
-If there is a picture or description of the pin, then the user should be able to view them  
+* The username of the creator of the pin  
+* The type of pin  
+* The time frame when the pin starts and when the pin ends  
+* If there is a picture or description of the pin, then the user should be able to view them  
+
 RAT: In order for a user to view information about a pin.  
 DEP: FR4  
 
