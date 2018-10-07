@@ -20,7 +20,30 @@ PinMe is a social media app that allows users to see various types of events goi
 PinMe is a map-based social media app that allows users to see local events in real time. The main feature will be the map user-interface, which will allow users to place pins using GPS. These pins will show where events are happening near the user, with examples including: study groups, social gatherings, sports meetups, food distribution, accident warnings, and other types of special events.
 
 ### 1.3 Definitions, Acronyms, and Abbreviations
-
+<table>
+<thead>
+<tr>
+<th>Username</th>
+<th>Pass</th>
+<th>Email</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Testuser1</td>
+<td>testpass</td>
+<td>example<i></i>@email.com</td>
+<td>Online</td>
+</tr>
+<tr>
+<td>Usertest2</td>
+<td>pass123</td>
+<td>another<i></i>@example.com</td>
+<td>Offline</td>
+</tr>
+</tbody>
+</table>
 ### 1.4 References
 
 
