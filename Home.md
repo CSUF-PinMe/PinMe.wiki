@@ -4,12 +4,12 @@
 <a href="#description"> 2. Description</a><br>
 <a href="#requirements"> 3. Requirements</a><br>
 &nbsp;&nbsp; <a href="#ui-req"> 3.1 UI Requirements</a><br>
-&nbsp;&nbsp; <a href="#ui-req"> 3.2 Functional Requirements</a><br>
-&nbsp;&nbsp; <a href="#ui-req"> 3.3 Non-Functional Requirements</a><br>
+&nbsp;&nbsp; <a href="#functional-req"> 3.2 Functional Requirements</a><br>
+&nbsp;&nbsp; <a href="#nonfunctional-req"> 3.3 Non-Functional Requirements</a><br>
 <a href="#prioritization"> 4. Prioritization</a><br>
 <a href="#diagrams"> 5. Diagrams</a></p>
 
-## Introduction
+## 1. Introduction
 
 This wiki will first cover an in-depth description of the project's scope. Then, a list of specific requirements the project needs will be explained in detail. Finally, the priorities of each of these requirements will be assigned in order to ensure the project is completed successfully. This will provide a more solid idea of the expected flow of the development and testing phases.
 
@@ -25,9 +25,9 @@ PinMe is a map-based social media app that allows users to see local events in r
 
 
 
-## Description
+## 2. Description
 
-## Requirements
+## 3. Requirements
 ### 3.1.1 User Interface
 
 Figure 1: PinMe Sign Up page
@@ -84,9 +84,9 @@ The Menu will allow users to alter information in their profile, view and manage
 
 ![Select an item from the menu](https://imgur.com/q0KIfu5.png)
 
-## Prioritization 
+## 4. Prioritization 
 
-## Diagrams
+## 5. Diagrams
 
 The following diagram shows the user case diagram created for the PinMe app. This diagram illustrates the different ways that external entities will interact with the app.
 
