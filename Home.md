@@ -170,7 +170,16 @@ DEP: FR8
 
 ### 3.3 Non-functional Requirements
 
-## 4. Prioritization 
+## 4. Prioritization
+
+Request will be filtered in to three levels, high medium, and low. The high level will have the highest priority; will consist of bugs and issues that prevent the user from using the app.
+
+ The medium level will have medium priority; will consist of bugs that don’t harm user interacting but harm user performance. 
+
+Low level will have the lowest priority; will consist of individual bugs user have and features requested user. If team approve of a request feature, it could move up in priority.  
+
+To approve of new features our team will vote on which feature would be more beneficial to PinMe.  The feature with the most votes will be class as medium level, as for the other features they will be class as low level. 
+
 
 ## 5. Diagrams
 
