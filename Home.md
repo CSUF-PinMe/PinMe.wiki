@@ -1,13 +1,13 @@
 # Welcome to the PinMe wiki!
 
-<p><a href="#intro"> 1. Introduction</a><br>
-<a href="#description"> 2. Description</a><br>
-<a href="#requirements"> 3. Requirements</a><br>
+<p><a href="#1-introduction"> 1. Introduction</a><br>
+<a href="#2-description"> 2. Description</a><br>
+<a href="#3-requirements"> 3. Requirements</a><br>
 &nbsp;&nbsp; <a href="#ui-req"> 3.1 UI Requirements</a><br>
 &nbsp;&nbsp; <a href="#functional-req"> 3.2 Functional Requirements</a><br>
 &nbsp;&nbsp; <a href="#nonfunctional-req"> 3.3 Non-Functional Requirements</a><br>
-<a href="#prioritization"> 4. Prioritization</a><br>
-<a href="#diagrams"> 5. Diagrams</a></p>
+<a href="#4-prioritization"> 4. Prioritization</a><br>
+<a href="#5-diagrams"> 5. Diagrams</a></p>
 
 ## 1. Introduction
 
@@ -28,7 +28,7 @@ PinMe is a map-based social media app that allows users to see local events in r
 ## 2. Description
 
 ## 3. Requirements
-### 3.1.1 User Interface
+### 3.1 User Interface
 
 ## 4. Prioritization 
 
