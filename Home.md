@@ -71,6 +71,97 @@ The database will store all the information needed for the accounts, the informa
 ## 3. Requirements
 
 ### 3.1 UI Requirements
+
+#### _3.1.1.1 UI Requirement 1.1_
+**ID: UIR1**  
+TITLE: Main window  
+DESC: Given that a user has downloaded and started the app, a window must be displayed to the user.  
+RAT: In order for the user to see a UI.  
+DEP: None.  
+
+#### _3.1.1.2 UI Requirement 1.2_
+**ID: UIR2**  
+TITLE: Login Page  
+DESC: Given that the main window has opened, the first page displayed by the window should allow the user to sign in with email and password, go to another page to create a new account, or recover email and password.  
+RAT: In order for the user to log in or go sign up for a new account on a new page.  
+DEP: UIR1  
+
+#### _3.1.1.3 UI Requirement 1.3_
+**ID: UIR3**  
+TITLE: Sign Up Page  
+DESC: Given that the user selected to create a new account from the login page, they should be able to enter a username, email, and password to create a new account.  
+RAT: In order for the user to create a new account for the app.  
+DEP: UIR2  
+
+#### _3.1.1.4 UI Requirement 1.4_
+**ID: UIR4**  
+TITLE: Home Page  
+DESC: Given that the user has signed in, the sign in page should turn into a new page with a map view that contains the core functionality of the app.  
+RAT: In order for the UI to house the core functionality of the app.  
+DEP: UIR2  
+
+#### _3.1.1.5 UI Requirement 1.5_
+**ID: UIR5**  
+TITLE: Create Pin Button  
+DESC: Given that the map has loaded, the user should be able to touch a button in the bottom right of the screen to create a pin.  
+RAT: In order for the UI to support the creation of pins.  
+DEP: UIR4  
+
+#### _3.1.1.6 UI Requirement 1.6_
+**ID: UIR6**  
+TITLE: Create Pin on User Location Button  
+DESC: Given that the user has selected to create a new pin, an option should be displayed to allow the user to create a pin on their location.  
+RAT: In order for the UI to support the creation of pins.  
+DEP: UIR5  
+
+#### _3.1.1.7 UI Requirement 1.7_
+**ID: UIR7**  
+TITLE: Create Pin on Manual Location Button  
+DESC: Given that the user has selected to create a new pin, an option should be displayed to allow the user to create a pin on a location by manual input.  
+RAT: In order for the UI to support the creation of pins.  
+DEP: UIR5  
+
+#### _3.1.1.8 UI Requirement 1.8_
+**ID: UIR8**  
+TITLE: Pin Placement Page  
+DESC: Given that the user has selected to manually selection the location of the pin, a new page should load allowing the user to move the pin around the map and set the location.  
+RAT: In order for the UI to display a map allowing the user to create a pin.  
+DEP: UIR7  
+
+#### _3.1.1.9 UI Requirement 1.9_
+**ID: UIR9**  
+TITLE: Pin Information Page  
+DESC: Given that the user has confirmed the location of the pin, a new page should load allowing the user to enter information about the pin.  
+RAT: In order for the UI to support the input of information for the pins.  
+DEP: UIR6, UIR8  
+
+#### _3.1.1.10 UI Requirement 1.10_
+**ID: UIR10**  
+TITLE: Search Button  
+DESC: Given that the map has loaded, the user should be able to search dropped pins on the map based on filters or keywords.  
+RAT: In order for the UI to search of pins on the map.  
+DEP: UIR4  
+
+#### _3.1.1.11 UI Requirement 1.11_
+**ID: UIR11**  
+TITLE: Menu Button  
+DESC: Given that the map has loaded, the user should be able to touch a button in the top left to open the menu.  
+RAT: In order for the UI to support the menu page.  
+DEP: UIR4  
+
+#### _3.1.1.12 UI Requirement 1.12_
+**ID: UIR12**  
+TITLE: Menu Page:  
+DESC: Given that the user has selected to open the menu, a menu drawer should open from the left side of the screen displaying options (buttons):
+* Profile  
+* My Pins  
+* Favorites  
+* Settings  
+* Sign out    
+
+RAT: In order for the user to interact with the app’s settings.  
+DEP: UIR11  
+
 ### 3.2 Functional Requirements
 This section includes the requirements that specify all the fundamental actions of the software system
 #### _3.2.1.1 Functional Requirement 1.1_
