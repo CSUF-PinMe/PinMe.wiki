@@ -151,7 +151,7 @@ DEP: UIR4
 
 #### _3.1.1.12 UI Requirement 1.12_
 **ID: UIR12**  
-TITLE: Menu Page:  
+TITLE: Menu Page  
 DESC: Given that the user has selected to open the menu, a menu drawer should open from the left side of the screen displaying options (buttons):
 * Profile  
 * My Pins  
