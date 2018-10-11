@@ -76,84 +76,84 @@ This application only has one type of user which only interacts with the applica
 
 ### 3.1 UI Requirements
 
-#### _3.1.1.1 UI Requirement 1.1_
+#### _3.1.1 UI Requirement 1.1_
 **ID: UIR1**  
 TITLE: Main window  
 DESC: Given that a user has downloaded and started the app, a window must be displayed to the user.  
 RAT: In order for the user to see a UI.  
 DEP: None.  
 
-#### _3.1.1.2 UI Requirement 1.2_
+#### _3.1.2 UI Requirement 1.2_
 **ID: UIR2**  
 TITLE: Login Page  
 DESC: Given that the main window has opened, the first page displayed by the window should allow the user to sign in with email and password, go to another page to create a new account, or recover email and password.  
 RAT: In order for the user to log in or go sign up for a new account on a new page.  
 DEP: UIR1  
 
-#### _3.1.1.3 UI Requirement 1.3_
+#### _3.1.3 UI Requirement 1.3_
 **ID: UIR3**  
 TITLE: Sign Up Page  
 DESC: Given that the user selected to create a new account from the login page, they should be able to enter a username, email, and password to create a new account.  
 RAT: In order for the user to create a new account for the app.  
 DEP: UIR2  
 
-#### _3.1.1.4 UI Requirement 1.4_
+#### _3.1.4 UI Requirement 1.4_
 **ID: UIR4**  
 TITLE: Home Page  
 DESC: Given that the user has signed in, the sign in page should turn into a new page with a map view that contains the core functionality of the app.  
 RAT: In order for the UI to house the core functionality of the app.  
 DEP: UIR2  
 
-#### _3.1.1.5 UI Requirement 1.5_
+#### _3.1.5 UI Requirement 1.5_
 **ID: UIR5**  
 TITLE: Create Pin Button  
 DESC: Given that the map has loaded, the user should be able to touch a button in the bottom right of the screen to create a pin.  
 RAT: In order for the UI to support the creation of pins.  
 DEP: UIR4  
 
-#### _3.1.1.6 UI Requirement 1.6_
+#### _3.1.6 UI Requirement 1.6_
 **ID: UIR6**  
 TITLE: Create Pin on User Location Button  
 DESC: Given that the user has selected to create a new pin, an option should be displayed to allow the user to create a pin on their location.  
 RAT: In order for the UI to support the creation of pins.  
 DEP: UIR5  
 
-#### _3.1.1.7 UI Requirement 1.7_
+#### _3.1.7 UI Requirement 1.7_
 **ID: UIR7**  
 TITLE: Create Pin on Manual Location Button  
 DESC: Given that the user has selected to create a new pin, an option should be displayed to allow the user to create a pin on a location by manual input.  
 RAT: In order for the UI to support the creation of pins.  
 DEP: UIR5  
 
-#### _3.1.1.8 UI Requirement 1.8_
+#### _3.1.8 UI Requirement 1.8_
 **ID: UIR8**  
 TITLE: Pin Placement Page  
 DESC: Given that the user has selected to manually selection the location of the pin, a new page should load allowing the user to move the pin around the map and set the location.  
 RAT: In order for the UI to display a map allowing the user to create a pin.  
 DEP: UIR7  
 
-#### _3.1.1.9 UI Requirement 1.9_
+#### _3.1.9 UI Requirement 1.9_
 **ID: UIR9**  
 TITLE: Pin Information Page  
 DESC: Given that the user has confirmed the location of the pin, a new page should load allowing the user to enter information about the pin.  
 RAT: In order for the UI to support the input of information for the pins.  
 DEP: UIR6, UIR8  
 
-#### _3.1.1.10 UI Requirement 1.10_
+#### _3.1.10 UI Requirement 1.10_
 **ID: UIR10**  
 TITLE: Search Button  
 DESC: Given that the map has loaded, the user should be able to search dropped pins on the map based on filters or keywords.  
 RAT: In order for the UI to search of pins on the map.  
 DEP: UIR4  
 
-#### _3.1.1.11 UI Requirement 1.11_
+#### _3.1.11 UI Requirement 1.11_
 **ID: UIR11**  
 TITLE: Menu Button  
 DESC: Given that the map has loaded, the user should be able to touch a button in the top left to open the menu.  
 RAT: In order for the UI to support the menu page.  
 DEP: UIR4  
 
-#### _3.1.1.12 UI Requirement 1.12_
+#### _3.1.12 UI Requirement 1.12_
 **ID: UIR12**  
 TITLE: Menu Page  
 DESC: Given that the user has selected to open the menu, a menu drawer should open from the left side of the screen displaying options (buttons):
@@ -168,31 +168,31 @@ DEP: UIR11
 
 ### 3.2 Functional Requirements
 This section includes the requirements that specify all the fundamental actions of the software system
-#### _3.2.1.1 Functional Requirement 1.1_
+#### _3.2.1 Functional Requirement 1.1_
 **ID: FR1**  
 TITLE: User Registration  
 DESC: A user should be able to register through the mobile application. The user must provide a user-name, email, and  password  
 RAT: In order for a user to register  
 DEP: none  
-#### _3.2.1.2 Functional Requirement 1.2_
+#### _3.2.2 Functional Requirement 1.2_
 **ID: FR2**  
 TITLE: User log-in  
 DESC: Given that a user has registered, then the user should be able to log into the application. The log-in information   will be stored via Amazon Web Services and in the future the users should logged in automatically.  
 RAT: In order for a user to log in  
 DEP: FR1  
-#### _3.2.1.3 Functional Requirement 1.3_
+#### _3.2.3 Functional Requirement 1.3_
 **ID: FR3**  
 TITLE: Turn location services on  
 DESC: Given that a user has logged in, then the user should have the option to turn location services on or off.  
 RAT: In order for a user to turn location services on or off  
 DEP: FR2  
-#### _3.2.1.4 Functional Requirement 1.4_
+#### _3.2.4 Functional Requirement 1.4_
 **ID: FR4**  
 TITLE: View interactive map  
 DESC: Given that a user has logged in, then the first page that is shown is an interactive map. From this page users  should be able to add a pin, view a pin, select the menu, and search for events. Any nearby events should be shown on the   map for the user to select and view.  
 RAT: In order for the user to view the interactive map  
 DEP: FR2  
-#### _3.2.1.5 Functional Requirement 1.5_
+#### _3.2.5 Functional Requirement 1.5_
 **ID: FR5**  
 TITLE: Adding a pin  
 DESC: Given that a user has reached the interactive map, the user should be able to pick a location and add a pin to the  interactive map. The information that can be added includes:  
@@ -204,7 +204,7 @@ DESC: Given that a user has reached the interactive map, the user should be able
 
 RAT: In order for a user to add a pin.  
 DEP: FR4  
-#### _3.2.1.6 Functional Requirement 1.6__
+#### _3.2.6 Functional Requirement 1.6__
 **ID: FR6**  
 TITLE: Viewing a pin  
 DESC: Given that a user has reached the interactive map, the user should be able to select a nearby pin and view  information about the pint. This information should include:  
@@ -215,7 +215,7 @@ DESC: Given that a user has reached the interactive map, the user should be able
 
 RAT: In order for a user to view information about a pin.  
 DEP: FR4
-#### _3.2.1.7 Functional Requirement 1.7_
+#### _3.2.7 Functional Requirement 1.7_
 **ID: FR7**  
 TITLE: Menu  
 DESC: Given that a user has reached the interactive map, the user should be able to go to the menu. The menu should   include:
@@ -225,7 +225,7 @@ DESC: Given that a user has reached the interactive map, the user should be able
  
 RAT: In order for a user to access the main menu  
 DEP: FR4  
-#### _3.2.1.8 Functional Requirement 1.8_
+#### _3.2.8 Functional Requirement 1.8_
 **ID: FR8**  
 TITLE: Search  
 DESC: Given that a user has reached the interactive map, the user should be able to select a nearby pin and view  information about the pint. This information should include: 
@@ -236,43 +236,43 @@ DESC: Given that a user has reached the interactive map, the user should be able
 
 RAT: In order for a user to view information about a pin.  
 DEP: FR4  
-#### _3.2.1.9 Functional Requirement 1.9_
+#### _3.2.9 Functional Requirement 1.9_
 **ID: FR9**  
 TITLE: Picking a Location  
 DESC: Given that a user has hit the add pin button, then the user should be able to enter a location either manually or   through location services. For manual entry, the user will enter a the specific address of the pin which will include:  state, city, address, and zip code.  
 RAT: In order for a user to pick a location to place a pin.  
 DEP: FR5  
-#### _3.2.1.10 Functional Requirement 1.10_
+#### _3.2.10 Functional Requirement 1.10_
 **ID: FR10**  
 TITLE: Entering pin information  
 DESC: Given that a user has hit the add pin button and chosen a location, then the user should be able to enter   information about the pin that will be dropped.  
 RAT: In order for a user to enter information about a pin.  
 DEP: FR9  
-#### _3.2.1.11 Functional Requirement 1.11_
+#### _3.2.11 Functional Requirement 1.11_
 **ID: FR11**  
 TITLE: Viewing/changing profile information  
 DESC: Given that a user has selected a pin to view from the interactive map, then the user should be able to.  
 RAT: In order for a user to pick a location to place a pin.  
 DEP: FR7    
-#### _3.2.1.12 Functional Requirement 1.12_
+#### _3.2.12 Functional Requirement 1.12_
 **ID: FR12**  
 TITLE: Viewing favorited pins  
 DESC: Given that the user has selected the menu button, then the user should be able to view their favorited pins.  
 RAT: In order for a user to view their favorited pins.  
 DEP: FR7  
-#### _3.2.1.13 Functional Requirement 1.13_
+#### _3.2.13 Functional Requirement 1.13_
 **ID: FR13**  
 TITLE: Viewing/changing settings  
 DESC: Given that the user has selected the menu button, then the user should be able to view access and change settings.   The starting app will only have the ability to change the map radius.  
 RAT: In order for a user to view their favorited pins.  
 DEP: FR7  
-#### _3.2.1.14 Functional Requirement 1.14_
+#### _3.2.14 Functional Requirement 1.14_
 **ID: FR14**  
 TITLE: Manual Search  
 DESC: Given that the user has selected the search button, then user should be able to manually enter text and search for   any events that contain related text fields. Results will then be displayed based on any connections made  
 RAT: In order for the user to search manually  
 DEP: FR8  
-#### _3.2.1.15 Functional Requirement 1.15_
+#### _3.2.15 Functional Requirement 1.15_
 **ID: FR15**  
 TITLE: Filtered Search  
 DESC: Given that the user has selected the search button, then user should be able to press a filter option that will  display results based on the chosen filters applied  
