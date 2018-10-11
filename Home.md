@@ -67,7 +67,35 @@ The system will keep track of the users currently logged in, the pins that are c
 The two APIs PinMe will use are a Google Maps API for looking at and placing pins on a map, and Amazon Cognito for creating accounts, assigning them emails and passwords, and using them to sign in to the app itself. These APIs will be interacted with to handle the data relating to map locations, GPS location services, storing account information, and sign up/login capabilities. The system will be an intermediary stop between the client and the APIs in order to process whatever requests that are being sent to the APIs.
 
 #### 2.1.4 The Database
-The database will store all the information needed for the accounts, the information inputted on the pins, the location of the pins (latitude and longitude), and various other settings to be implemented. There will be two types of databases: one for account information, and one for pin information. 
+Amazon DynamoDB will be used to store all data for the pins. There will be two tables, one to store the event information the user enters when creating the pin such as the event name and description, and another one to store the pin data such as longitude and latitude.   
+
+When a pin is created, a new entry to both tables in the database will be made with the following schema:
+
+#### **Pin Data Table**
+* **pinID**: Unique id for each pin
+* **userID**: Unique id associated with each user's account
+* **latitude**: latitude value of pin
+* **longitude**: longitude value of pin
+
+#### Example  
+| pinId | userId | timeStamp | latitude | longitude |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| 93856  | 645  | 10/10/2018, 7:35:02 PM  | 36.812617  | -119.745802  |
+| 76593  | 923  | 7/3/2018, 3:12:54 PM  | 37.775054  | -122.417329  |
+
+#### **Events Table**
+* **pinID**: Unique id for each pin
+* **eventName**: Name of the event
+* **eventType**: The type of event
+* **startTime**: The time the event is starting
+* **endTime**: The time the event is ending
+* **description**: Description of the event
+
+#### Example  
+| pinId | eventName | eventType | startTime | endTime | description | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 93856  | "Donuts and Coffee at Engineering"  | "Food"  | "4/7/2018, 7:00:00 AM"  | "4/7/2018, 10:00:00 AM"  | "Have some free donuts and coffee while you meet the new faculty!"  |
+| 76593  | "Car Accident on Shaw"  | "Warning"  | "4/8/2018, 5:00:00 PM"  | "4/8/2018, 6:00:00 PM"   | "There is a car accident on Shaw Ave. Avoid!"  |
 
 ### 2.2 Users
 This application only has one type of user which only interacts with the application on their phone (the client). The client will be responsible for all functionality given to the user, including creating/logging in to an account, placing a new pin, editing the pin's information/description, searching for preexisting pins, and changing settings on the app.
