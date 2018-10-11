@@ -54,7 +54,7 @@ PinMe is a map-based social media app that allows users to see local events in r
 ## 2. Description
 ### 2.1 Product Components
 There are four main components to the PinMe application: the client, the system, the APIs,and the database, and these items roughly interact as shown in the figure below.
-![Project Components](https://imgur.com/mA6gGPX.png)
+![Project Components](https://imgur.com/j5OwFXF.png)
 #### 2.1.1 The Client
 The client is the user interactive experience a person will see when using the PinMe app. This is the application that the user will download and use to interact with the other components, which may include other users. The client will initiate interaction with the system, and this interaction will be done through a simple, user-friendly GUI. The GUI is an essential component of the client, therefore the rest of the app will need to be built around it. The user experience is holding a higher priority at the moment than user performance; once the functionality of the GUI is solidified, performance will become the next priority. The GUI framework will be developed using React Native and one of its many kits for building animated GUIs.
 
