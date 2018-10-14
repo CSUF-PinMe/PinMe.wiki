@@ -53,52 +53,73 @@ PinMe is a map-based social media app that allows users to see local events in r
 
 ## 2. Description
 ### 2.1 Product Components
-There are four main components to the PinMe application: the client, the system, the APIs,and the database, and these items roughly interact as shown in the figure below.
+There are four main components to the PinMe application: the user, the app/client, Google Maps API, and the AWS backend that is comprised of various components. The interactions are shown in the image below.
 ![Project Components](https://imgur.com/j5OwFXF.png)
-#### 2.1.1 The Client
-The client is the user interactive experience a person will see when using the PinMe app. This is the application that the user will download and use to interact with the other components, which may include other users. The client will initiate interaction with the system, and this interaction will be done through a simple, user-friendly GUI. The GUI is an essential component of the client, therefore the rest of the app will need to be built around it. The user experience is holding a higher priority at the moment than user performance; once the functionality of the GUI is solidified, performance will become the next priority. The GUI framework will be developed using React Native and one of its many kits for building animated GUIs.
 
-#### 2.1.2 The System
-The system is the intermediary component that will control the interactions of the application with the user, the database, and the APIs that will be used. It will process the requests from the application to store user-inputted data into the Amazon RDS (used as a database), as well as any necessary interactions the application will need with the Google Maps API (used for map interactions) and the Amazon Cognito API (used for login system for user accounts). The system will always be running to process any information requests.
+#### 2.1.1 Users
+This application only has one type of user which only interacts with the application on their phone (the client). The client will be responsible for all functionality given to the user, including creating/logging in to an account, placing a new pin, editing the pin's information/description, searching for preexisting pins, and changing settings on the app.
 
-The system will keep track of the users currently logged in, the pins that are currently placed within the chosen radius on the map, and where the user’s location currently is. It will also contain the necessary programming to implement changes in settings that the user will specify as well.
+#### 2.1.2 The Client/App
+The client is the user interactive experience a person will see when using the PinMe app. This is the application that the user will download and use to interact with the other components, which may include other users. The client will initiate interaction with the system, and this interaction will be done through a simple, user-friendly GUI. The GUI is an essential component of the client, therefore the rest of the app will need to be built around it. The user experience is holding a higher priority at the moment than user performance; once the functionality of the GUI is solidified, performance will become the next priority. The GUI framework will be developed using React Native and one of its many kits for building animated GUIs.  
 
-#### 2.1.3 The API
-The two APIs PinMe will use are a Google Maps API for looking at and placing pins on a map, and Amazon Cognito for creating accounts, assigning them emails and passwords, and using them to sign in to the app itself. These APIs will be interacted with to handle the data relating to map locations, GPS location services, storing account information, and sign up/login capabilities. The system will be an intermediary stop between the client and the APIs in order to process whatever requests that are being sent to the APIs.
+#### 2.1.3 AWS Back-end
 
-#### 2.1.4 The Database
+The AWS back-end is comprised of five different components: S3, Cognito, API Gateway, Lambda, and DynamoDB.
+
+- #### Amazon S3  
+  S3 will be used to store any media files uploaded by the user. Media files include pictures or video clips of the event that they attach when creating a new pin.
+
+- #### Amazon Cognito
+  Cognito will handle all user authentication and account management for the application. It adds user sign-up, sign-in and access control to our application which we can then manage on the AWS Console by setting password requirements or (MFA) multifactor authentication.
+
+- #### Amazon API Gateway
+  API Gateway will be used to create and manage the APIs used by the application to access back-end resources (DynamoDB) with Lambda making the application serverless. We will create different API endpoints (POST, GET, ...) to perform different tasks based on what the user is doing.
+
+- #### Amazon Lambda
+  Lambda will be used to access back-end resources (DynamoDB) after getting triggered by an API call. We will create different Lambda functions to perform different tasks such as creating a new entry in the database, or retrieving data from the database.
+
+- #### Amazon DynamoDB
+  DynamoDB will be used as the database for the app to store data for the pins dropped on the map.
+
+#### 2.1.4 Google Maps API
+The API will be used in conjunction with the React Native Maps component for Android and iOS. It will be used to display the main component of the app, the map view that will house the pins dropped and will allow the user to move around to different regions.
+
+#### 2.1.5 The Database
 Amazon DynamoDB will be used to store all data for the pins. There will be two tables, one to store the event information the user enters when creating the pin such as the event name and description, and another one to store the pin data such as longitude and latitude.   
 
 When a pin is created, a new entry to both tables in the database will be made with the following schema:
 
 #### **Pin Data Table**
-* **pinID**: Unique id for each pin
-* **userID**: Unique id associated with each user's account
-* **latitude**: latitude value of pin
-* **longitude**: longitude value of pin
+| Attribute name | Type | Description |
+| ------------- | ------------- | ------------- |
+| userId | number | Unique id for each user |
+| pinID | number | Unique id for each pin |
+| timeStamp | string | String containing the date and time when the pin was created |
 
 #### Example  
-| pinId | userId | timeStamp | latitude | longitude |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| 93856  | 645  | 10/10/2018, 7:35:02 PM  | 36.812617  | -119.745802  |
-| 76593  | 923  | 7/3/2018, 3:12:54 PM  | 37.775054  | -122.417329  |
+| userId | pinId | timeStamp |
+| ------------- | ------------- | ------------- |
+| 645  | 93856  | "10/10/2018, 7:35:02 PM"  |
+| 923  | 76593  | "7/3/2018, 3:12:54 PM"  |
 
 #### **Events Table**
-* **pinID**: Unique id for each pin
-* **eventName**: Name of the event
-* **eventType**: The type of event
-* **startTime**: The time the event is starting
-* **endTime**: The time the event is ending
-* **description**: Description of the event
+
+| Attribute name | Type | Description |
+| ------------- | ------------- | ------------- |
+| pinId | number | Unique id for each pin |
+| eventName | string | Name of the event |
+| eventType | string | The type of event |
+| startTime | string | The date and time the event is starting |
+| endTime | string | The date and time the event is ending |
+| description | string | Description of the event |
+| latitude | number | Latitude coordinate value of pin |
+| longitude | number | Longitude coordinate value of pin |
 
 #### Example  
-| pinId | eventName | eventType | startTime | endTime | description | 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 93856  | "Donuts and Coffee at Engineering"  | "Food"  | "4/7/2018, 7:00:00 AM"  | "4/7/2018, 10:00:00 AM"  | "Have some free donuts and coffee while you meet the new faculty!"  |
-| 76593  | "Car Accident on Shaw"  | "Warning"  | "4/8/2018, 5:00:00 PM"  | "4/8/2018, 6:00:00 PM"   | "There is a car accident on Shaw Ave. Avoid!"  |
-
-### 2.2 Users
-This application only has one type of user which only interacts with the application on their phone (the client). The client will be responsible for all functionality given to the user, including creating/logging in to an account, placing a new pin, editing the pin's information/description, searching for preexisting pins, and changing settings on the app.
+| pinId | eventName | eventType | startTime | endTime | description | latitude | longitude |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 93856  | "Donuts and Coffee at Engineering"  | "Food"  | "4/7/2018, 7:00:00 AM"  | "4/7/2018, 10:00:00 AM"  | "Have some free donuts and coffee while you meet the new faculty!"  | 36.812617  | -119.745802  |
+| 76593  | "Car Accident on Shaw"  | "Warning"  | "4/8/2018, 5:00:00 PM"  | "4/8/2018, 6:00:00 PM"   | "There is a car accident on Shaw Ave. Avoid!"  | 37.775054  | -122.417329  |
 
 ## 3. Requirements
 
