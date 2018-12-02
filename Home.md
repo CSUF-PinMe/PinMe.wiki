@@ -343,6 +343,10 @@ To approve of new features our team will vote on which feature would be more ben
 
 ## 5. Diagrams
 
-The following diagram shows the user case diagram created for the PinMe app. This diagram illustrates the different ways that external entities will interact with the app.
+The following diagram shows the user case diagram created for the PinMe app. This diagram illustrates the different ways that external entities will interact within the app.
 
 ![UML](https://imgur.com/RhdKigU.png)
+
+The following diagram shows the class diagram created for the PinMe app. This diagram illustrates the different ways that the different classes and pages will interact within the app.
+
+![Class Diagram](https://imgur.com/QLtXKZw.png)
