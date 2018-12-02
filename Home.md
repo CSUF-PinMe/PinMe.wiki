@@ -345,4 +345,4 @@ To approve of new features our team will vote on which feature would be more ben
 
 The following diagram shows the user case diagram created for the PinMe app. This diagram illustrates the different ways that external entities will interact with the app.
 
-![UML](https://imgur.com/Fb3S53M.png)
+![UML](https://imgur.com/RhdKigU.png)
