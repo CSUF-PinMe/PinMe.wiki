@@ -253,14 +253,15 @@ DESC: Given that a user has reached the interactive map, the user should be able
 
 RAT: In order for a user to add a pin.  
 DEP: FR4  
-#### _3.2.6 Functional Requirement 1.6__
+#### _3.2.6 Functional Requirement 1.6_
 **ID: FR6**  
-TITLE: Viewing a pin  
-DESC: Given that a user has reached the interactive map, the user should be able to select a nearby pin and view  information about the pint. This information should include:  
-* The username of the creator of the pin  
-* The type of pin  
-* The time frame when the pin starts and when the pin ends  
-* If there is a picture or description of the pin, then the user should be able to view them 
+TITLE: Clicking a pin  
+DESC: Given that a user has reached the interactive map, the user should be able to select a nearby pin and view interactive options for that pin:
+* The description of the pin  
+* The name of the pin  
+* Get directions to the pin  
+* get an Uber or a Lyft to the pin.
+* View the pin in google maps.
 
 RAT: In order for a user to view information about a pin.  
 DEP: FR4
@@ -268,64 +269,64 @@ DEP: FR4
 **ID: FR7**  
 TITLE: Menu  
 DESC: Given that a user has reached the interactive map, the user should be able to go to the menu. The menu should   include:
-* A Profile option where the user can look or update their profile information including their name, contact info, change     password or change email  
-* The user will have a favorites section where they can view their favorited pins  
-* The user will be able to change the settings in the app: area radius  
+* The user will have a home button that takes them to the interactive map. 
+* The user will have a 'My pins' section to view their pins they've set.
+* The user will have a search button that takes them to a search page.
  
-RAT: In order for a user to access the main menu  
+RAT: In order for the user to navigate around the app.  
 DEP: FR4  
 #### _3.2.8 Functional Requirement 1.8_
 **ID: FR8**  
 TITLE: Search  
-DESC: Given that a user has reached the interactive map, the user should be able to select a nearby pin and view  information about the pint. This information should include: 
+DESC: Given that a user has reached the search page then the user should be able to search for any pin on the map by the name. Results will show all relevant information about that pin, presented as a list of cards, and provide a clickable button to take the user to that spot on the map with the pin in the center. Relevant information includes: 
 * The username of the creator of the pin  
-* The type of pin  
+* The name of the pin  
 * The time frame when the pin starts and when the pin ends  
-* If there is a picture or description of the pin, then the user should be able to view them  
+* Description of the pin
 
-RAT: In order for a user to view information about a pin.  
+RAT: In order for a user to search for pins and view information about it.  
 DEP: FR4  
 #### _3.2.9 Functional Requirement 1.9_
 **ID: FR9**  
-TITLE: Picking a Location  
-DESC: Given that a user has hit the add pin button, then the user should be able to enter a location either manually or   through location services. For manual entry, the user will enter a the specific address of the pin which will include:  state, city, address, and zip code.  
-RAT: In order for a user to pick a location to place a pin.  
-DEP: FR5  
+TITLE: Getting Directions  
+DESC: Given that a user has clicked on a pin, the user should be able to get directions to that pin through the google toolbar.  
+RAT: In order for a user to get directions to a pin.  
+DEP: FR6  
 #### _3.2.10 Functional Requirement 1.10_
 **ID: FR10**  
 TITLE: Entering pin information  
-DESC: Given that a user has hit the add pin button and chosen a location, then the user should be able to enter   information about the pin that will be dropped.  
+DESC: Given that a user has hit the add pin button and chose a location, then the user should be able to enter information about the pin that will be dropped.  
 RAT: In order for a user to enter information about a pin.  
 DEP: FR9  
 #### _3.2.11 Functional Requirement 1.11_
 **ID: FR11**  
-TITLE: Viewing/changing profile information  
-DESC: Given that a user has selected a pin to view from the interactive map, then the user should be able to.  
-RAT: In order for a user to pick a location to place a pin.  
-DEP: FR7    
+TITLE: Viewing/deleting Pins added by the user  
+DESC: Given that a user has dropped a pin, then the user should be able to see a list of all their pins as well as being able to delete those pins.  
+RAT: In order for a user to see and manage their dropped pins.  
+DEP: FR5    
 #### _3.2.12 Functional Requirement 1.12_
 **ID: FR12**  
-TITLE: Viewing favorited pins  
-DESC: Given that the user has selected the menu button, then the user should be able to view their favorited pins.  
-RAT: In order for a user to view their favorited pins.  
+TITLE: Ordering a Lyft or an Uber  
+DESC: Given that the user has selected a pin on the interactive map, then the user should be able order and uber or a lyft to or from the pin's location.  
+RAT: In order for the user to be able to order a lfyt or uber to or from the pin's location.  
 DEP: FR7  
 #### _3.2.13 Functional Requirement 1.13_
 **ID: FR13**  
-TITLE: Viewing/changing settings  
-DESC: Given that the user has selected the menu button, then the user should be able to view access and change settings.   The starting app will only have the ability to change the map radius.  
-RAT: In order for a user to view their favorited pins.  
-DEP: FR7  
+TITLE: Canceling a pin  
+DESC: Given that the user has begun entering information about a pin, then the user should be able to cancel the pin if he/she so decides.  
+RAT: In order for the user to cancel a pin placement.  
+DEP: FR5  
 #### _3.2.14 Functional Requirement 1.14_
 **ID: FR14**  
-TITLE: Manual Search  
-DESC: Given that the user has selected the search button, then user should be able to manually enter text and search for   any events that contain related text fields. Results will then be displayed based on any connections made  
-RAT: In order for the user to search manually  
-DEP: FR8  
+TITLE: Change location in the middle of adding pin  
+DESC: Given that the user has begun entering information about a pin, they should be able to change locations without losing any info they have already entered.   
+RAT: In order for the user to easily change location of the pin without losing already inputted data.      
+DEP: FR5  
 #### _3.2.15 Functional Requirement 1.15_
 **ID: FR15**  
 TITLE: Filtered Search  
-DESC: Given that the user has selected the search button, then user should be able to press a filter option that will  display results based on the chosen filters applied  
-RAT: In order for the user to pick a filter to narrow search results  
+DESC: Given that the user has begun a search, then the list of pins should filter real time. The filter will apply to the names of the pin.  
+RAT: In order for the user search for specific pins.   
 DEP: FR8  
 
 ### 3.3 Non-functional Requirements
