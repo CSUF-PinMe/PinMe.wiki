@@ -152,56 +152,47 @@ RAT: In order for the UI to support the creation of pins.
 DEP: UIR4  
 
 #### _3.1.6 UI Requirement 1.6_
-**ID: UIR6**  
-TITLE: Create Pin on User Location Button  
-DESC: Given that the user has selected to create a new pin, an option should be displayed to allow the user to create a pin on their location.  
-RAT: In order for the UI to support the creation of pins.  
-DEP: UIR5  
-
-#### _3.1.7 UI Requirement 1.7_
 **ID: UIR7**  
 TITLE: Create Pin on Manual Location Button  
 DESC: Given that the user has selected to create a new pin, an option should be displayed to allow the user to create a pin on a location by manual input.  
 RAT: In order for the UI to support the creation of pins.  
 DEP: UIR5  
 
-#### _3.1.8 UI Requirement 1.8_
+#### _3.1.7 UI Requirement 1.7_
 **ID: UIR8**  
 TITLE: Pin Placement Page  
-DESC: Given that the user has selected to manually selection the location of the pin, a new page should load allowing the user to move the pin around the map and set the location.  
+DESC: Given that the user has selected to manually selection the location of the pin, a new page should load, allowing the user to move the pin around the map and set the location.  
 RAT: In order for the UI to display a map allowing the user to create a pin.  
 DEP: UIR7  
 
-#### _3.1.9 UI Requirement 1.9_
+#### _3.1.8 UI Requirement 1.8_
 **ID: UIR9**  
 TITLE: Pin Information Page  
-DESC: Given that the user has confirmed the location of the pin, a new page should load allowing the user to enter information about the pin.  
+DESC: Given that the user has confirmed the location of the pin, a new page should load, allowing the user to enter information about the pin.  
 RAT: In order for the UI to support the input of information for the pins.  
 DEP: UIR6, UIR8  
 
-#### _3.1.10 UI Requirement 1.10_
+#### _3.1.9 UI Requirement 1.9_
 **ID: UIR10**  
 TITLE: Search Button  
-DESC: Given that the map has loaded, the user should be able to search dropped pins on the map based on filters or keywords.  
+DESC: Given that the map has loaded, the user should be able to search dropped pins on the map based on event name.  
 RAT: In order for the UI to search of pins on the map.  
 DEP: UIR4  
 
-#### _3.1.11 UI Requirement 1.11_
+#### _3.1.10 UI Requirement 1.10_
 **ID: UIR11**  
 TITLE: Menu Button  
 DESC: Given that the map has loaded, the user should be able to touch a button in the top left to open the menu.  
 RAT: In order for the UI to support the menu page.  
 DEP: UIR4  
 
-#### _3.1.12 UI Requirement 1.12_
+#### _3.1.11 UI Requirement 1.11_
 **ID: UIR12**  
 TITLE: Menu Page  
 DESC: Given that the user has selected to open the menu, a menu drawer should open from the left side of the screen displaying options (buttons):
-* Profile  
+* Search 
+* Map
 * My Pins  
-* Favorites  
-* Settings  
-* Sign out    
 
 RAT: In order for the user to interact with the app’s settings.  
 DEP: UIR11  
@@ -229,7 +220,7 @@ DEP: FR2
 #### _3.2.4 Functional Requirement 1.4_
 **ID: FR4**  
 TITLE: View interactive map  
-DESC: Given that a user has logged in, then the first page that is shown is an interactive map. From this page users  should be able to add a pin, view a pin, select the menu, and search for events. Any nearby events should be shown on the   map for the user to select and view.  
+DESC: Given that a user has logged in, then the first page that is shown is an interactive map. From this page users  should be able to add a pin, view a pin, select the menu, search for events, and view pin user has made. Any nearby events should be shown on the map for the user to select and view.  
 RAT: In order for the user to view the interactive map  
 DEP: FR2  
 #### _3.2.5 Functional Requirement 1.5_
@@ -238,8 +229,7 @@ TITLE: Adding a pin
 DESC: Given that a user has reached the interactive map, the user should be able to pick a location and add a pin to the  interactive map. The information that can be added includes:  
 * The user’s username  
 * What type of pin the user wants to place  
-* The start and end time of the pin. The start and end times should include a date as well as time for each to avoid any  conflicts  
-* The user can choose to add a picture of the pin  
+* The start and end time of the pin.
 * The user can choose to add a description of the pin  
 
 RAT: In order for a user to add a pin.  
@@ -251,7 +241,7 @@ DESC: Given that a user has reached the interactive map, the user should be able
 * The description of the pin  
 * The name of the pin  
 * Get directions to the pin  
-* get an Uber or a Lyft to the pin.
+* Get an Uber or a Lyft to the pin.
 * View the pin in google maps.
 
 RAT: In order for a user to view information about a pin.  
