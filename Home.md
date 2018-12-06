@@ -66,17 +66,8 @@ The client is the user interactive experience a person will see when using the P
 
 The AWS back-end is comprised of five different components: S3, Cognito, API Gateway, Lambda, and DynamoDB.
 
-- #### Amazon S3  
-  S3 will be used to store any media files uploaded by the user. Media files include pictures or video clips of the event that they attach when creating a new pin.
-
 - #### Amazon Cognito
   Cognito will handle all user authentication and account management for the application. It adds user sign-up, sign-in and access control to our application which we can then manage on the AWS Console by setting password requirements or (MFA) multifactor authentication.
-
-- #### Amazon API Gateway
-  API Gateway will be used to create and manage the APIs used by the application to access back-end resources (DynamoDB) with Lambda making the application serverless. We will create different API endpoints (POST, GET, ...) to perform different tasks based on what the user is doing.
-
-- #### Amazon Lambda
-  Lambda will be used to access back-end resources (DynamoDB) after getting triggered by an API call. We will create different Lambda functions to perform different tasks such as creating a new entry in the database, or retrieving data from the database.
 
 - #### Amazon DynamoDB
   DynamoDB will be used as the database for the app to store data for the pins dropped on the map.
