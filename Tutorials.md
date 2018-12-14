@@ -29,4 +29,4 @@ When prompted with this page, enter the Username and Password that you just crea
 
 > * Note: if you have forgotten your password, simply press the "Forgot Password" button, enter your email into the prompted field, and you will be sent an email with your password.
 
-Click the "SIGN IN" button, and you will be sent to the PinMe home page!
+Click the "SIGN IN" button, and you will be sent to the PinMe home page.
