@@ -338,7 +338,7 @@ RAT: In order for the user to see the all of the pins.
 
 #### _3.3.1 Non-Functional Requirement 1.5_
 **ID: NFR5**  
-TITLE: Delete Pin 
+TITLE: Delete Pin  
 DESC: The pin will load with ease. It will load upon opening the app and when the refresh button is press.
 RAT: In order for the user to see the all of the pins.   
 
