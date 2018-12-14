@@ -322,25 +322,32 @@ RAT: In order for the user to see the all of the pins.
 **ID: NFR2**  
 TITLE: Sliding the drawer menu  
 DESC: User will be able to use the sliding drawer menu with ease. User will also be able to close the drawer with ease.
-RAT: In order for the user to see the all of the pins.   
+RAT: In order for the user to see gain access to the different pages.   
 
 #### _3.3.1 Non-Functional Requirement 1.3_
 **ID: NFR3**  
 TITLE: Go to user location
-DESC: The pin will load with ease. It will load upon opening the app and when the refresh button is press.
-RAT: In order for the user to see the all of the pins.   
+DESC: The user location will calibrate the user location faster and seamlessly move to the user location.  
+RAT: In order for the user to see their current location when it isn't visible.     
 
 #### _3.3.1 Non-Functional Requirement 1.4_
 **ID: NFR4**  
 TITLE: Go to pin location
-DESC: The pin will load with ease. It will load upon opening the app and when the refresh button is press.
-RAT: In order for the user to see the all of the pins.   
+DESC: When using the search and MyPin page user are allow to click on the name to go to the pin location. This feature will need to seamlessly switch the pages and go to the pin location.  
+RAT: In order for the user to pin point the location of the pin selected.   
 
 #### _3.3.1 Non-Functional Requirement 1.5_
 **ID: NFR5**  
-TITLE: Delete Pin  
-DESC: The pin will load with ease. It will load upon opening the app and when the refresh button is press.
-RAT: In order for the user to see the all of the pins.   
+TITLE: Deleting Pin  
+DESC: While on the MyPin page, user are allow to delete their pin. The delete button will need the action to delete the pin with ease and fully erase the pin from the database.
+RAT: In order for the user to clean their MyPin page with ease.   
+
+#### _3.3.1 Non-Functional Requirement 1.6_
+**ID: NFR6**  
+TITLE: Global Variable  
+DESC: Have variable like current user, pin info, and region be global to allow the ease of calling the variable when needed.  
+RAT: In order for the function to call the different variable with ease.  
+
 
 ## 4. Prioritization
 
