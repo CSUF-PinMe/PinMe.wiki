@@ -6,6 +6,11 @@ The following page shows a step-by-step tutorial of how to use the PinMe app and
 <a href="#3-the-pinme-map-home-page"> 3. The PinMe Map home page</a><br>
 <a href="#4-map-button-functions"> 4. Map button functions</a><br>
 <a href="#5-menu"> 5. Menu</a><br>
+<a href="#6-adding-a-new-pin"> 6. Adding a new pin</a><br>
+<a href="#7-searching-for-pins"> 7. Searching for pins</a><br>
+<a href="#8-my-pins-page"> 8. My pins page</a><br>
+<b href="#81-deleting-a-pin"> 8.1 Deleting a pin</b><br>
+<a href="#additional-example-images"> Additional Example Images</a><br>
 
 ### 1. Creating a new account
 <img src="https://imgur.com/fCqEiUJ.png" height="700"> 
@@ -38,7 +43,7 @@ Click the "SIGN IN" button, and you will be sent to the PinMe home page.
 ### 3. The PinMe Map home page
 <img src="https://imgur.com/80z1z6T.png" height="700"> 
 
-Now that you're logged in, you're ready to begin creating and finding events near you! This map is the PinMe home page, and on it you will find red pins showing events going on near you. If you tap on one of the pins, you will see a title and quick description of the event that is going on at that location, as shown in the figure in the ["Map button functions"](https://github.com/CSUF-PinMe/PinMe/wiki/Tutorials/_edit#4-map-button-functions) section of this tutorial page!
+Now that you're logged in, you're ready to begin creating and finding events near you! This map is the PinMe home page, and on it you will find red pins showing events going on near you. If you tap on one of the pins, you will see a title and quick description of the event that is going on at that location, as shown in the figure in the <a href="#4-map-button-functions">"Map button functions"</a> section of this tutorial page!
 
 ### 4. Map button functions
 
@@ -46,7 +51,7 @@ Now that you're logged in, you're ready to begin creating and finding events nea
 
 Now that you know how to view events near you, let's learn the functions of the main buttons on the home screen.
 
-In the top left corner of your screen, you will see an icon with three horizontal bars. This is the "Menu" button. The Menu can also be opened by swiping from the very left of your screen towards the center of it. Give it a try! If you would like to learn more about the Menu, go to the <a href="#5-menu">"Menu"</a><br> section of this tutorial.
+In the top left corner of your screen, you will see an icon with three horizontal bars. This is the "Menu" button. The Menu can also be opened by swiping from the very left of your screen towards the center of it. Give it a try! If you would like to learn more about the Menu, go to the <a href="#5-menu">"Menu"</a> section of this tutorial.
 
 In the top right of the corner, there is a button that contains a circular shape with four lines around it. This is the "User Location" button. It will center the map onto a blue dot which represents the geographical location of where you currently are. An example of what this looks like on your screen is in the ["Additional Example Images"]() section of this tutorial. 
 
@@ -73,4 +78,3 @@ If you would like to get more than just directions to the pin you have selected,
 #### 8.1 Deleting a pin
 
 ### 9. Additional Example Images
-["Additional Example Images"]()
