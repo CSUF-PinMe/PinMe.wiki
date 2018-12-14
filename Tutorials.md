@@ -46,7 +46,7 @@ Now that you're logged in, you're ready to begin creating and finding events nea
 
 Now that you know how to view events near you, let's learn the functions of the main buttons on the home screen.
 
-In the top left corner of your screen, you will see an icon with three horizontal bars. This is the "Menu" button. The Menu can also be opened by swiping from the very left of your screen towards the center of it. Give it a try! If you would like to learn more about the Menu, go to the ["Menu"](https://github.com/CSUF-PinMe/PinMe/wiki/Tutorials/_edit#5-menu) section of this tutorial.
+In the top left corner of your screen, you will see an icon with three horizontal bars. This is the "Menu" button. The Menu can also be opened by swiping from the very left of your screen towards the center of it. Give it a try! If you would like to learn more about the Menu, go to the ["Menu"](https://github.com/CSUF-PinMe/PinMe/wiki/Tutorials#4-map-button-functions) section of this tutorial.
 
 In the top right of the corner, there is a button that contains a circular shape with four lines around it. This is the "User Location" button. It will center the map onto a blue dot which represents the geographical location of where you currently are. An example of what this looks like on your screen is in the ["Additional Example Images"]() section of this tutorial. 
 
