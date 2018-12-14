@@ -75,6 +75,9 @@ The Menu allows you to navigate through the PinMe app. You can always pull up th
 
 ### 6. Adding a new pin
 
+> Note: clicking this image will redirect you to youtube.com. Beware!
+[<img src="https://imgur.com/ALVbRWI.png">](https://www.youtube.com/watch?v=JN866DV6_O4&feature=youtu.be "Adding a new pin")
+
 ### 7. Searching for pins
 
 ### 8. My pins page
