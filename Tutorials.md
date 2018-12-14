@@ -75,13 +75,33 @@ The Menu allows you to navigate through the PinMe app. You can always pull up th
 
 ### 6. Adding a new pin
 
+<img src="https://imgur.com/XCtaVA7.png" height="600">
+
+<img src="https://imgur.com/eat7p4C.png" height="600">
+
+<img src="https://imgur.com/DXrWR0R.png" height="600">
+
+<img src="https://imgur.com/xRjHhEI.png" height="600">
+
 > Note: clicking this image will redirect you to youtube.com. Beware!
 [<img src="https://imgur.com/ALVbRWI.png">](https://www.youtube.com/watch?v=JN866DV6_O4&feature=youtu.be "Adding a new pin")
 
 ### 7. Searching for pins
 
+<img src="https://imgur.com/gkQKuCF.png" height="600">
+
+<img src="https://imgur.com/IdOUIS1.png" height="600">
+
 ### 8. My pins page
+
+<img src="https://imgur.com/rBYpoGx.png" height="600">
 
 #### 8.1 Deleting a pin
 
+<img src="https://imgur.com/PFt17LE.png" height="600">
+
 ### Additional Example Images
+
+<img src="https://imgur.com/89eW9i4.png" height="600">
+
+> Note: did you jump here from the "Map button functions" section of the wiki? If so, click <a href="#4-map-button-functions"> here</a> to jump back to where you left off!
