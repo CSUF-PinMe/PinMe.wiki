@@ -314,14 +314,14 @@ DEP: FR8
 
 #### _3.3.1 Non-Functional Requirement 1.1_
 **ID: NFR1**  
-TITLE: Loading Pin
-DESC: The pin will load with ease. It will load upon opening the app and when the refresh button is press.
-RAT: In order for the user to see the all of the pins.   
+TITLE: Loading Pin  
+DESC: The pin will load with ease. It will load upon opening the app and when the refresh button is press.  
+RAT: In order for the user to see the all of the pins.     
 
 #### _3.3.1 Non-Functional Requirement 1.2_
 **ID: NFR2**  
-TITLE: Sliding the drawer menu
-DESC: The pin will load with ease. It will load upon opening the app and when the refresh button is press.
+TITLE: Sliding the drawer menu  
+DESC: User will be able to use the sliding drawer menu with ease. User will also be able to close the drawer with ease.
 RAT: In order for the user to see the all of the pins.   
 
 #### _3.3.1 Non-Functional Requirement 1.3_
