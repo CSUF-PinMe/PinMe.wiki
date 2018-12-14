@@ -114,7 +114,7 @@ You can also select the "Cancel" button if you no longer want to create an event
 If you are still confused about how to work this function, click on the following image in order to watch a video of this function in action.
 
 > Note: clicking this image will redirect you to youtube.com. Beware!
-[<img src="https://imgur.com/ALVbRWI.png">](https://www.youtube.com/watch?v=JN866DV6_O4&feature=youtu.be "Adding a new pin")
+[<img src="https://imgur.com/ALVbRWI.png" width="500">](https://www.youtube.com/watch?v=JN866DV6_O4&feature=youtu.be "Adding a new pin")
 
 ### 7. Searching for pins
 
