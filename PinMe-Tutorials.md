@@ -27,7 +27,7 @@ If all of these fields have been filled out correctly, click the "SIGN UP" butto
 
 After creating your new account, you should receive an email that looks like the following image. 
 
-<img src="https://imgur.com/t5tROPX.png" >
+<img src="https://imgur.com/t5tROPX.png" height="275">
 
 Enter that number into the field on the prompt within the PinMe app, and you have successfully created your PinMe account!
 
