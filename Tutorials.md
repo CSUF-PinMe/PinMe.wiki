@@ -2,6 +2,7 @@
 The following page shows a step-by-step tutorial of how to use the PinMe app and how to navigate through each page.
 
 <p><a href="#1-creating-a-new-account"> 1. Creating a new account</a><br>
+<p><a href="#2-logging-in-to-your-new-account"> 2. Logging in to your new account</a><br>
 
 ### 1. Creating a new account
 <img src="https://imgur.com/fCqEiUJ.png" height="700"> 
@@ -19,7 +20,7 @@ After creating your new account, you should receive an email that looks like the
 
 Enter that number into the field on the prompt within the PinMe app, and you have successfully created your PinMe account!
 
-### 2. Creating a new account
+### 2. Logging in to your new account
 <img src="https://imgur.com/EegYF8P.png" height="700"> 
 
 After successfully creating a PinMe account, now it's time to login and start using PinMe!
