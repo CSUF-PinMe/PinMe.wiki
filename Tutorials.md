@@ -1,5 +1,5 @@
-# PinMe Usage
-The following page shows pictures of the various screens within the PinMe application, what each screen does, and what the screen's function is.
+# Tutorials
+The following page shows a step-by-step tutorial of how to use the PinMe app and how to navigate through each page.
 
 <p><a href="#1-pinme-sign-up-page"> 1. PinMe Sign Up page</a><br>
 <a href="#2-pinme-login-page"> 2. PinMe Login page</a><br>
@@ -11,38 +11,16 @@ The following page shows pictures of the various screens within the PinMe applic
 <a href="#8-search-function"> 8. Search function</a><br>
 <a href="#9-menu-selection"> 9. Menu selection</a><br>
 
-### 1. PinMe Sign Up page
-![PinMe Sign Up page](https://imgur.com/9LIeoBk.png)  
-When a user first opens the PinMe app, they will be required to create an account within the app. The user will be required to provide a user name, password, and email address. Features to be added include the ability to recover a lost or forgotten password by sending an email to the user.
+### 1. Creating a new account
+<img src="https://imgur.com/fCqEiUJ.png" height="700"> 
 
-### 2. PinMe Login page
-![PinMe Login page](https://imgur.com/lXcqMxb.png)  
-After creating an account, a returning user will be required to log in to their account in order to access the PinMe app. Features to be added include the ability to sign in using an existing Google account.
+Welcome to the PinMe application! The first thing you will need to do as a new user of the PinMe app is create a new account so you can start searching for and creating events near you!  
+> * Note before you make an account: these fields cannot be changed after the account is created, so make sure you choose wisely!
 
-### 3. Home page
-![PinMe Home page](https://imgur.com/MSOipPn.png)  
-After logging in, the user will be sent to the Home page of the PinMe app. The Home page will show the active map with placed pins near the user's current location. From the Home page, the user can create a new pin, search for existing pins representing local events, or access the menu with additional options.
+In order to create a new account, create a personal username you would like to be recognized by within the app by typing it into the "Username" form field. Next, enter a secure password (must include one uppercase letter, one number, and one symbol) into the "Password" field in order to prevent others from logging in to your account. Then enter a valid email address that can be connected to your account into the "Email" field. You will be sent a confirmation code to verify your account, so be sure to use the correct email. Finally, enter a valid phone number in the "Phone Number", including a plus sign, then your country's area code (for example, a United States based number would take the form +15551234). 
 
-### 4. New pin selected
-![Create a new pin](https://imgur.com/UP7N4Zt.png)  
-If the user selects the "new pin" option, two additional options will pop up. The top option will create a new pin at the user's current location, and the bottom option will create a new pin on the map which will require the user to manually enter its address.
+If all of these fields have been filled out correctly, click the "SIGN UP" button, and your account should be good to go!
 
-### 5. Pin placement
-![Place a new pin on the map](https://imgur.com/VeRT8gy.png)  
-Upon selecting the option to place a pin on the user's location, a new red pin will show up on the map. The user will be able to move this pin to the location of their choice. The grayed pins represent other events already on the map (they are grayed out in order to emphasize which pin is being manipulated).
-
-### 6. Customize the event's information
-![Enter the pin's information after choosing a spot for it on the map](https://imgur.com/hZ18W2S.png)  
-After the user decides where they would like the pin to be placed, a prompt will ask for custom information about the event. Required fields include the Name of the event, the Event Type (which will be used to filter events through the search function), and the Time the event will be occurring. Optional fields include adding a picture relating to the event and a longer description of the event if the Name field is not enough to describe what it is.
-
-### 7. The pin has been placed
-![Pin successfully placed](https://imgur.com/RQUKYDT.png)  
-After entering the required information, the event has successfully been placed where the user put it on the map.
-
-### 8. Search function
-![Search for pins in your area](https://imgur.com/KzVppEp.png)  
-From the Home page, an event can be searched for by clicking the magnifying glass in the upper right-hand corner. The bar icon shown in the search bar in the above figure will allow the user to change which filters are on when searching for events relevant to their interests.
-
-### 9. Menu selection
-![Select an item from the menu](https://imgur.com/JG7UpRn.png)  
-The Menu will allow users to alter information in their profile, view and manage the pins they have created in the past, view and manage their favorite pins, change settings within the app, and log out of their account.
+After creating your new account, you should receive an email that looks like the following image. 
+<img src="https://imgur.com/t5tROPX.png" >
+Enter that number into the field on the prompt within the PinMe app, and you have successfully created your PinMe account!
