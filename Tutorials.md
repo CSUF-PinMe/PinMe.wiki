@@ -9,11 +9,11 @@ The following page shows a step-by-step tutorial of how to use the PinMe app and
 <a href="#6-adding-a-new-pin"> 6. Adding a new pin</a><br>
 <a href="#7-searching-for-pins"> 7. Searching for pins</a><br>
 <a href="#8-my-pins-page"> 8. My pins page</a><br>
-<b href="#81-deleting-a-pin"> 8.1 Deleting a pin</b><br>
+&nbsp;&nbsp; <a href="#81-deleting-a-pin"> 8.1 Deleting a pin</a><br>
 <a href="#additional-example-images"> Additional Example Images</a><br>
 
 ### 1. Creating a new account
-<img src="https://imgur.com/fCqEiUJ.png" height="700"> 
+<img src="https://imgur.com/fCqEiUJ.png" height="600"> 
 
 Welcome to the PinMe application! The first thing you will need to do as a new user of the PinMe app is create a new account so you can start searching for and creating events near you!
 
@@ -30,7 +30,7 @@ After creating your new account, you should receive an email that looks like the
 Enter that number into the field on the prompt within the PinMe app, and you have successfully created your PinMe account!
 
 ### 2. Logging in to your new account
-<img src="https://imgur.com/EegYF8P.png" height="700"> 
+<img src="https://imgur.com/EegYF8P.png" height="600"> 
 
 After successfully creating a PinMe account, now it's time to login and start using PinMe!
 
@@ -41,21 +41,21 @@ When prompted with this page, enter the Username and Password that you just crea
 Click the "SIGN IN" button, and you will be sent to the PinMe home page.
 
 ### 3. The PinMe Map home page
-<img src="https://imgur.com/80z1z6T.png" height="700"> 
+<img src="https://imgur.com/80z1z6T.png" height="600"> 
 
 Now that you're logged in, you're ready to begin creating and finding events near you! This map is the PinMe home page, and on it you will find red pins showing events going on near you. If you tap on one of the pins, you will see a title and quick description of the event that is going on at that location, as shown in the figure in the <a href="#4-map-button-functions">"Map button functions"</a> section of this tutorial page!
 
 ### 4. Map button functions
 
-<img src="https://imgur.com/B4s7bgG.png" height="700"> 
+<img src="https://imgur.com/B4s7bgG.png" height="600"> 
 
 Now that you know how to view events near you, let's learn the functions of the main buttons on the home screen.
 
 In the top left corner of your screen, you will see an icon with three horizontal bars. This is the "Menu" button. The Menu can also be opened by swiping from the very left of your screen towards the center of it. Give it a try! If you would like to learn more about the Menu, go to the <a href="#5-menu">"Menu"</a> section of this tutorial.
 
-In the top right of the corner, there is a button that contains a circular shape with four lines around it. This is the "User Location" button. It will center the map onto a blue dot which represents the geographical location of where you currently are. An example of what this looks like on your screen is in the ["Additional Example Images"]() section of this tutorial. 
+In the top right of the corner, there is a button that contains a circular shape with four lines around it. This is the "User Location" button. It will center the map onto a blue dot which represents the geographical location of where you currently are. An example of what this looks like on your screen is in the <a href="#additional-example-images">"Additional Example Images"</a> section of this tutorial. 
 
-Now, on the bottom right of the screen with a plus sign, you'll see one of the most important buttons in the app: the "Add Pin" button! This button will allow you to begin adding your own events to the map, as well as refresh the pins to make sure you are always updated on real-time events near you! If you would like to learn more about this button, go to the ["Adding a new pin"]() section of this tutorial.
+Now, on the bottom right of the screen with a plus sign, you'll see one of the most important buttons in the app: the Add Pin button! This button will allow you to begin adding your own events to the map, as well as refresh the pins to make sure you are always updated on real-time events near you! If you would like to learn more about this button, go to the <a href="#6-adding-a-new-pin">"Adding a new pin"</a> section of this tutorial.
 
 Finally, when you have clicked on a pin on the map, you may notice that the Add Pin button moves up and two other buttons appear below it. The left-hand button will open a screen that will give you directions from your location to the pin you have selected! The button on the right-hand side will open the pin you have selected in Google Maps. 
 
@@ -63,11 +63,15 @@ Now you can begin to browse around the PinMe app! Continue reading this tutorial
 
 #### 4.1 Hitch a ride!
 
+<img src="https://imgur.com/tTdMSSv.png" height="600">
+
 If you would like to get more than just directions to the pin you have selected, try tapping the information bubble that pops up on the pin when you select it! If you have any ride-sharing apps like Uber, Lyft, or Waze installed on your phone, an options screen will appear to allow you to open the location of the pin you have selected directly into one of these apps. Try it out and grab a ride to an event near you!
 
 ### 5. Menu
 
+<img src="https://imgur.com/8dlE5XE.png" height="600"> 
 
+The Menu allows you to navigate through the PinMe app. You can always pull up the menu no matter what page you are on, just swipe from the left edge of your screen toward the right. From the menu, you can navigate to the <a href="#7-searching-for-pins">Search</a> page, and the <a href="#8-my-pins-page">My Pins</a> page, and you can always navigate back to the main screen my clicking the <a href="#4-map-button-functions"> Map</a><br> option.
 
 ### 6. Adding a new pin
 
@@ -77,4 +81,4 @@ If you would like to get more than just directions to the pin you have selected,
 
 #### 8.1 Deleting a pin
 
-### 9. Additional Example Images
+### Additional Example Images
