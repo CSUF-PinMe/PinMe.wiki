@@ -310,7 +310,13 @@ DESC: Given that the user has begun a search, then the list of pins should filte
 RAT: In order for the user search for specific pins.   
 DEP: FR8  
 
-### 3.3 Non-functional Requirements
+### 3.3 Non-Functional Requirements
+
+#### _3.3.1 Non-Functional Requirement 1.1_
+**ID: NFR1**  
+TITLE: Loading Pin
+DESC: The pin will load with ease. It will load upon opening the app and when the refresh button is press. 
+RAT: In order for the user to see the all of the pins.   
 
 ## 4. Prioritization
 
