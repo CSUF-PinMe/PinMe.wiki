@@ -361,4 +361,8 @@ The following diagram shows the user case diagram created for the PinMe app. Thi
 
 The following diagram shows the class diagram created for the PinMe app. This diagram illustrates the different ways that the different classes and pages will interact within the app.
 
-![Class Diagram](https://imgur.com/QLtXKZw.png)
+![Class Diagram](https://imgur.com/QLtXKZw.png)  
+
+The following diagram shows the sequence diagram for the PinMe app. This diagram illustrates hows classes will interact with one another and how the functions will work within the app.
+
+![Sequence Diagram](https://imgur.com/xuWPJ5w.png)
