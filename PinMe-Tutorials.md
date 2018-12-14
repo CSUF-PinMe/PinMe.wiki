@@ -49,7 +49,7 @@ Now that you're logged in, you're ready to begin creating and finding events nea
 
 <img src="https://imgur.com/80z1z6T.png" height="600"> 
 
-This map is the PinMe home page, and on it you will find red pins showing events going on near you. If you tap on one of the pins, you will see a title and quick description of the event that is going on at that location, as shown in the figure in the <a href="#4-map-button-functions">"Map button functions"</a> section of this tutorial page!
+This map is the PinMe home page, and on it you will find red pins showing events going on near you. If you tap on one of the pins, you will see a title and quick description of the event that is going on at that location, as shown in the figure in the <a href="#4-map-button-functions">Map button functions</a> section of this tutorial page!
 
 ### 4. Map button functions
 
@@ -57,11 +57,11 @@ Now that you know how to view events near you, let's learn the functions of the 
 
 <img src="https://imgur.com/B4s7bgG.png" height="600"> 
 
-In the top left corner of your screen, you will see an icon with three horizontal bars. This is the "Menu" button. The Menu can also be opened by swiping from the very left of your screen towards the center of it. Give it a try! If you would like to learn more about the Menu, go to the <a href="#5-menu">"Menu"</a> section of this tutorial.
+In the top left corner of your screen, you will see an icon with three horizontal bars. This is the Menu button. The Menu can also be opened by swiping from the very left of your screen towards the center of it. Give it a try! If you would like to learn more about the Menu, go to the <a href="#5-menu">Menu</a> section of this tutorial.
 
-In the top right of the corner, there is a button that contains a circular shape with four lines around it. This is the "User Location" button. It will center the map onto a blue dot which represents the geographical location of where you currently are. An example of what this looks like on your screen is in the <a href="#additional-example-images">"Additional Example Images"</a> section of this tutorial. 
+In the top right of the corner, there is a button that contains a circular shape with four lines around it. This is the User Location button. It will center the map onto a blue dot which represents the geographical location of where you currently are. An example of what this looks like on your screen is in the <a href="#additional-example-images">Additional Example Images</a> section of this tutorial. 
 
-Now, on the bottom right of the screen with a plus sign, you'll see one of the most important buttons in the app: the Add Pin button! This button will allow you to begin adding your own events to the map, as well as refresh the pins to make sure you are always updated on real-time events near you! If you would like to learn more about this button, go to the <a href="#6-adding-a-new-pin">"Adding a new pin"</a> section of this tutorial.
+Now, on the bottom right of the screen with a plus sign, you'll see one of the most important buttons in the app: the Add Pin button! This button will allow you to begin adding your own events to the map, as well as refresh the pins to make sure you are always updated on real-time events near you! If you would like to learn more about this button, go to the <a href="#6-adding-a-new-pin">Adding a new pin</a> section of this tutorial.
 
 Finally, when you have clicked on a pin on the map, you may notice that the Add Pin button moves up and two other buttons appear below it. The left-hand button will open a screen that will give you directions from your location to the pin you have selected! The button on the right-hand side will open the pin you have selected in Google Maps. 
 
@@ -97,7 +97,7 @@ After selecting the new pin button, you will be taken to a screen that looks sim
 
 <img src="https://imgur.com/DXrWR0R.png" height="600">
 
-Now here is where you will enter the information about your event! Enter the title of your event in the "Event Name" section of the Pin Information page. Then, tap the empty space of the "Event Type" field to pick the main theme of your event. Type a short description about your event next, so anyone who wants to join in knows more details about it. Finally, enter a start and end time of your event in the format shown in the figure above. 
+Now here is where you will enter the information about your event! Enter the title of your event in the "Event Name" section of the Pin Information page. Then, tap the empty space of the "Event Type" field to pick the main theme of your event. Type a short description about your event next in the "Description" text field, so anyone who wants to join in knows more details about it. Finally, enter a start and end time of your event in the format shown in the figure above. 
 
 > Note: all form fields are required to be filled out, so be sure to include information in each one!
 
@@ -126,7 +126,7 @@ From the Search screen, you can simply type in a few letters of the name or desc
 
 <img src="https://imgur.com/IdOUIS1.png" height="600">
 
-Once you have found the event you are looking for, simply click the card of the pin you want to find and the app will navigate you back to the map screen, which will be centered on the pin you have selected. From there, you can figure out how to get there with the directions or Google Maps buttons described in the <a href="#4-map-button-functions"> Map button functions</a> section of this tutorial, or click on the description to call a ride to the event with the function described in the <a href="#41-hitch-a-ride"> 4.1 Hitch a ride!</a> section of this tutorial.
+Once you have found the event you are looking for, simply click the card of the pin you want to find and the app will navigate you back to the map screen, which will be centered on the pin you have selected. From there, you can figure out how to get there with the directions or Google Maps buttons described in the <a href="#4-map-button-functions"> Map button functions</a> section of this tutorial, or click on the description to call a ride to the event with the function described in the <a href="#41-hitch-a-ride"> Hitch a ride!</a> section of this tutorial.
 
 ### 8. My pins page
 
@@ -134,11 +134,12 @@ After you have created some events, you can view the events specific to your acc
 
 <img src="https://imgur.com/rBYpoGx.png" height="600">
 
-Here is where all of the events you have created will show up. You can also search through your events in a similar way to that which was described in the <a href="#7-searching-for-pins"> "Searching for pins"</a><br> section of this tutorial.
+Here is where all of the events you have created will show up. You can also search through your events in a similar way to that which was described in the <a href="#7-searching-for-pins"> Searching for pins</a> section of this tutorial.
 
 #### 8.1 Deleting a pin
 
 If you would like to delete the listing of one of your events that you created, you can select the trash can icon on the card of the event you would like to delete from your "My Pins" page. The prompt in the following figure will then pop up on your screen, ensuring that you have an extra precaution before permanently deleting the pin you created.
+
 <img src="https://imgur.com/PFt17LE.png" height="600">
 
 Select 'OK' to delete your pin, or select 'Cancel' to cancel the deletion.
