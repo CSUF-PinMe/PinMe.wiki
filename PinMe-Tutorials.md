@@ -5,6 +5,7 @@ The following page shows a step-by-step tutorial of how to use the PinMe app and
 <a href="#2-logging-in-to-your-new-account"> 2. Logging in to your new account</a><br>
 <a href="#3-the-pinme-map-home-page"> 3. The PinMe Map home page</a><br>
 <a href="#4-map-button-functions"> 4. Map button functions</a><br>
+&nbsp;&nbsp; <a href="#41-hitch-a-ride"> 4.1 Hitch a ride!</a><br>
 <a href="#5-menu"> 5. Menu</a><br>
 <a href="#6-adding-a-new-pin"> 6. Adding a new pin</a><br>
 <a href="#7-searching-for-pins"> 7. Searching for pins</a><br>
@@ -117,20 +118,37 @@ If you are still confused about how to work this function, click on the followin
 
 ### 7. Searching for pins
 
+If you have a specific pin or event in mind, this search functionality is for you. Simply tap the "Search" option from the <a href="#5-menu"> Menu</a> page to see a screen similar to the one shown in the figure below.
+
 <img src="https://imgur.com/gkQKuCF.png" height="600">
+
+From the Search screen, you can simply type in a few letters of the name or description of the event you are looking for. The results for that string of letters will update on your screen in real-time as you type, as shown in the figure below.
 
 <img src="https://imgur.com/IdOUIS1.png" height="600">
 
+Once you have found the event you are looking for, simply click the card of the pin you want to find and the app will navigate you back to the map screen, which will be centered on the pin you have selected. From there, you can figure out how to get there with the directions or Google Maps buttons described in the <a href="#4-map-button-functions"> Map button functions</a> section of this tutorial, or click on the description to call a ride to the event with the function described in the <a href="#41-hitch-a-ride"> 4.1 Hitch a ride!</a> section of this tutorial.
+
 ### 8. My pins page
+
+After you have created some events, you can view the events specific to your account by clicking on the "My Pins" page on the search menu. Once you have done so, you will see a screen pop up similar to that shown in the next figure.
 
 <img src="https://imgur.com/rBYpoGx.png" height="600">
 
+Here is where all of the events you have created will show up. You can also search through your events in a similar way to that which was described in the <a href="#7-searching-for-pins"> "Searching for pins"</a><br> section of this tutorial.
+
 #### 8.1 Deleting a pin
 
+If you would like to delete the listing of one of your events that you created, you can select the trash can icon on the card of the event you would like to delete from your "My Pins" page. The prompt in the following figure will then pop up on your screen, ensuring that you have an extra precaution before permanently deleting the pin you created.
 <img src="https://imgur.com/PFt17LE.png" height="600">
 
+Select 'OK' to delete your pin, or select 'Cancel' to cancel the deletion.
+
 ### Additional Example Images
+
+Image showing the blue dot that appears on the map, representing the user's current geographical location.
 
 <img src="https://imgur.com/89eW9i4.png" height="600">
 
 > Note: did you jump here from the "Map button functions" section of the wiki? If so, click <a href="#4-map-button-functions"> here</a> to jump back to where you left off!
+
+The creators of PinMe hope you enjoy using our app! Happy planning! :)
