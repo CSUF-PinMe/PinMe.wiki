@@ -153,9 +153,9 @@ DEP: UIR4
 
 #### _3.1.6 UI Requirement 1.6_
 **ID: UIR7**  
-TITLE: Create Pin on Manual Location Button  
-DESC: Given that the user has selected to create a new pin, an option should be displayed to allow the user to create a pin on a location by manual input.  
-RAT: In order for the UI to support the creation of pins.  
+TITLE: Google Toolbar  
+DESC: Given that the user has selected a pin, an option should be displayed to allow the user to open up google maps
+RAT: In order for the UI to provide directions.  
 DEP: UIR5  
 
 #### _3.1.7 UI Requirement 1.7_
