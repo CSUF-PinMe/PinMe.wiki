@@ -88,11 +88,27 @@ Next, we'll learn about arguably the most important feature in the PinMe app: ad
 
 <img src="https://imgur.com/XCtaVA7.png" height="600">
 
+After selecting the Add Pin button in the bottom right corner of the screen, you may notice that two additional buttons show up above it. The circular arrow allows you to refresh the map in order to see any new pins that may have been added, and the pin button allows you to begin the process of creating a new pin. So click that pin button, and let's make a new event!
+
 <img src="https://imgur.com/eat7p4C.png" height="600">
+
+After selecting the new pin button, you will be taken to a screen that looks similar to the one shown above. Here you will select the location where your event is happening. Select and drag the map until the pin lines up with where your event will be, and when you are ready to enter the pin's information, press the green 'check' button in the bottom right hand corner of the screen. If you do not want to create a pin just yet, simply press the red 'x' button on the bottom left hand side of the screen to go back to the home map screen.
 
 <img src="https://imgur.com/DXrWR0R.png" height="600">
 
+Now here is where you will enter the information about your event! Enter the title of your event in the "Event Name" section of the Pin Information page. Then, tap the empty space of the "Event Type" field to pick the main theme of your event. Type a short description about your event next, so anyone who wants to join in knows more details about it. Finally, enter a start and end time of your event in the format shown in the figure above. 
+
+> Note: all form fields are required to be filled out, so be sure to include information in each one!
+
+When all information looks correct, hit the "Create Pin" button, and you will be taken to a screen that looks similar to the one shown in the figure above. 
+
 <img src="https://imgur.com/xRjHhEI.png" height="600">
+
+Click on your pin, and see the name and description of it that you just made!
+
+If at any point you would like to change the location of your pin while you are filling out your form, tap the "Change Location" button, and you will be taken back to the screen where you can change its location. Don't worry - all the information you entered into the form fields will still be there when you get back to the form screen!
+
+You can also select the "Cancel" button if you no longer want to create an event, and you will be returned to the home map screen.
 
 > Note: clicking this image will redirect you to youtube.com. Beware!
 [<img src="https://imgur.com/ALVbRWI.png">](https://www.youtube.com/watch?v=JN866DV6_O4&feature=youtu.be "Adding a new pin")
