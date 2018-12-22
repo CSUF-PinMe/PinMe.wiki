@@ -54,7 +54,7 @@ PinMe is a map-based social media app that allows users to see local events in r
 ## 2. Description
 ### 2.1 Product Components
 There are four main components to the PinMe application: the user, the app/client, Google Maps API, and the AWS backend that is comprised of various components. The interactions are shown in the image below.
-![Project Components](https://imgur.com/j5OwFXF.png)
+![Project Components](https://i.imgur.com/y4tglT1.png)
 
 #### 2.1.1 Users
 This application only has one type of user which only interacts with the application on their phone (the client). The client will be responsible for all functionality given to the user, including creating/logging in to an account, placing a new pin, editing the pin's information/description, searching for preexisting pins, and changing settings on the app.
@@ -62,55 +62,50 @@ This application only has one type of user which only interacts with the applica
 #### 2.1.2 The Client/App
 The client is the user interactive experience a person will see when using the PinMe app. This is the application that the user will download and use to interact with the other components, which may include other users. The client will initiate interaction with the system, and this interaction will be done through a simple, user-friendly GUI. The GUI is an essential component of the client, therefore the rest of the app will need to be built around it. The user experience is holding a higher priority at the moment than user performance; once the functionality of the GUI is solidified, performance will become the next priority. The GUI framework will be developed using React Native and one of its many kits for building animated GUIs.  
 
-#### 2.1.3 AWS Back-end
+#### 2.1.3 AWS Amplify
+Amplify is a JavaScript library provided by Amazon Web Services (AWS) that allows you to create cloud-based applications. This is used to configure and access the resources (Cognito, DynamoDB) created on AWS.
 
-The AWS back-end is comprised of five different components: S3, Cognito, API Gateway, Lambda, and DynamoDB.
+#### 2.1.4 AWS Back-end
 
-- #### Amazon Cognito
-  Cognito will handle all user authentication and account management for the application. It adds user sign-up, sign-in and access control to our application which we can then manage on the AWS Console by setting password requirements or (MFA) multifactor authentication.
+The AWS back-end is comprised of various different components such as: AppSync, Cognito, and DynamoDB.
+- #### AWS AppSync
+  AppSync is used to manage the GraphQL API that's used for creating queries or mutations on the database.
+  > #### GraphQL
+  > - This is a querying language that makes it easy to query the database or make new entries using a simple query or mutation.
 
-- #### Amazon DynamoDB
+- #### AWS Cognito
+  Cognito will handle all user authentication and account management for the application. It adds user sign-up, sign-in and access control to our application which we can then manage on the AWS Console by setting password requirements or (MFA) multi-factor authentication.
+
+- #### AWS DynamoDB
   DynamoDB will be used as the database for the app to store data for the pins dropped on the map.
 
-#### 2.1.4 Google Maps API
+#### 2.1.5 Google Maps API
 The API will be used in conjunction with the React Native Maps component for Android and iOS. It will be used to display the main component of the app, the map view that will house the pins dropped and will allow the user to move around to different regions.
 
-#### 2.1.5 The Database
-Amazon DynamoDB will be used to store all data for the pins. There will be two tables, one to store the event information the user enters when creating the pin such as the event name and description, and another one to store the pin data such as longitude and latitude.   
+#### 2.1.6 The Database
+AWS DynamoDB will be used to store all data for the pins. There will be one table to contain all entries needed by the application.   
 
 When a pin is created, a new entry to both tables in the database will be made with the following schema:
 
 #### **Pin Data Table**
 | Attribute name | Type | Description |
 | ------------- | ------------- | ------------- |
-| userId | number | Unique id for each user |
-| pinID | number | Unique id for each pin |
-| timeStamp | string | String containing the date and time when the pin was created |
-
-#### Example  
-| userId | pinId | timeStamp |
-| ------------- | ------------- | ------------- |
-| 645  | 93856  | "10/10/2018, 7:35:02 PM"  |
-| 923  | 76593  | "7/3/2018, 3:12:54 PM"  |
-
-#### **Events Table**
-
-| Attribute name | Type | Description |
-| ------------- | ------------- | ------------- |
-| pinId | number | Unique id for each pin |
+| id | string | Unique id for each pin |
+| createdAt | string | timestamp of when pin was created |
+| userId | string | username of the user who created the pin |
 | eventName | string | Name of the event |
 | eventType | string | The type of event |
 | startTime | string | The date and time the event is starting |
 | endTime | string | The date and time the event is ending |
 | description | string | Description of the event |
-| latitude | number | Latitude coordinate value of pin |
-| longitude | number | Longitude coordinate value of pin |
+| latitude | string | Latitude coordinate value of pin |
+| longitude | string | Longitude coordinate value of pin |
 
 #### Example  
-| pinId | eventName | eventType | startTime | endTime | description | latitude | longitude |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 93856  | "Donuts and Coffee at Engineering"  | "Food"  | "4/7/2018, 7:00:00 AM"  | "4/7/2018, 10:00:00 AM"  | "Have some free donuts and coffee while you meet the new faculty!"  | 36.812617  | -119.745802  |
-| 76593  | "Car Accident on Shaw"  | "Warning"  | "4/8/2018, 5:00:00 PM"  | "4/8/2018, 6:00:00 PM"   | "There is a car accident on Shaw Ave. Avoid!"  | 37.775054  | -122.417329  |
+| id | createdAt | userId | eventName | eventType | startTime | endTime | description | latitude | longitude |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| "93856"  | "2018-12-06T03:47:56.147Z" | "jkvang" | "Donuts and Coffee at Engineering"  | "Food"  | "4/7/2018, 7:00:00 AM"  | "4/7/2018, 10:00:00 AM"  | "Have some free donuts and coffee while you meet the new faculty!"  | "36.812617"  | "-119.745802"  |
+| "76593"  | "2018-12-06T04:04:19.090Z" | "ecast96" | "Car Accident on Shaw"  | "Warning"  | "4/8/2018, 5:00:00 PM"  | "4/8/2018, 6:00:00 PM"   | "There is a car accident on Shaw Ave. Avoid!"  | "37.775054" | "-122.417329"  |
 
 ## 3. Requirements
 
